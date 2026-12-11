@@ -2,11 +2,11 @@
 
 **Research question.** Given a product category, name, and visual description, which two hazard labels should a designer check first, and which component does the historical evidence suggest reviewing?
 
-| Presenter | Slides | Question | Time |
+| Presenter | Section | Question | Time |
 |---|---|---|---:|
-| 1 | 1–4 | Where did the records come from, and how did we clean them? | 4:00 |
-| 2 | 5–7 | What patterns did we find, and did they recur on held-out notices? | 4:00 |
-| 3 | 8–11 | How well do two suggestions work, and what should a designer inspect? | 4:00 |
+| 1 | Data preparation | Where did the records come from, and how did we clean them? | 4:00 |
+| 2 | Pattern discovery | What patterns did we find, and did they recur on held-out notices? | 4:00 |
+| 3 | Slides 22–28 | How well do two suggestions work, and what should a designer inspect? | 4:00 |
 
 Allow 12 minutes to present and 2 minutes for questions. Use the main headline and visual on each slide. Keep the explanation and hand-off in the speaker notes. [Course requirements](Project%202_requirementpdf.pdf) · [Chinese outline](PPT制作方案.md) · [Project workflow](OUTLINE_NEO.md)
 
@@ -18,7 +18,7 @@ Allow 12 minutes to present and 2 minutes for questions. Use the main headline a
 | **Official hazard statement** | `official.hazard_description`, the CPSC text preserved as evidence. |
 | **Recall description** or **reason for recall** | `recall_description`, the RECALL-MM text describing why the product was recalled. |
 | **Failure mechanism** | A description of what fails and how, such as cracking at a hinge. In the preprocessing notebook, `failure_modes` holds categories extracted from `recall_description` using keywords. |
-| **Visual product description** and **visible structure cue** | `visual_product_description` is the image-derived appearance text. A cue such as a hinge or grille is extracted from that text. The preprocessing export calls these `visible_structures`. The official product description, where available, is a separate field under `official.product_description`. |
+| **Visual product description** | `visual_product_description` is the image-derived appearance text. The official product description, where available, is a separate field under `official.product_description`. |
 | **Source record** and **recall notice** | A source record is an original RECALL-MM row. A recall notice is an official CPSC announcement identified by its public recall number. |
 
 ## Presenter 1 — From source records to verified notices
@@ -72,47 +72,56 @@ The fire pattern agrees with the original paper's product–hazard heatmap. Both
 
 ## Presenter 3 — Evaluate suggestions and trace them to components
 
-### 8. Which extra fields are useful? (0:50)
+### Slide 22. From patterns to hazard suggestions
 
-Hold the logistic regression setting, grouped folds and two-label budget fixed. Show the change as each field is added.
+The category and clustering analyses link product information with hazard labels. Ask whether the product category, name and appearance can help shortlist the reference `hazard_classification` labels for a new product.
 
-| Inputs | Notices with a hit |
-|---|---:|
-| Product category | 4,526/6,637 |
-| Add product name | 5,300/6,637 |
-| Add visual product description | 5,390/6,637 |
-| Add visible structure cues | 5,393/6,637 |
+### Slide 23. Choose the number of suggestions (0:30)
 
-The product name adds the most hits. Structure cues add three hits and also give us a way to find relevant components later. [Feature comparison](recall_audit/02_危险分类评估.ipynb)
+Fit each baseline on four folds and predict one label in the fifth. Category frequency picks the most common hazard for the category and reaches 47.58% Hit@1. The Apriori baseline picks the eligible rule with greatest lift for that product category and reaches 46.29%. Both match fewer than half of the 6,637 reference notices. [Baseline evaluation](recall_audit/02_危险分类评估.ipynb)
 
-### 9. What did the course baselines and advanced methods teach us? (1:20)
+For category frequency, going from one to two labels raises the pooled hit rate from 47.58% to 68.19% and adds 1,368 hits. Three labels reach 78.79%, with 703 more hits. Use two as a manageable shortlist.
 
-- **kNN** directly tests whether similar products suggest useful hazards. Find the closest training notices and let their hazard labels vote, weighted by similarity. All five inner validations selected 21 neighbors.
-- **Gini decision tree and XGBoost** share inputs and folds. A single Gini tree repeatedly splits cases into purer groups. XGBoost adds trees sequentially to improve the current predictions. In this matched comparison, XGBoost has 606 more hits.
-- **Soft voting** combines logistic regression and XGBoost scores. It gains 35 hits over logistic regression alone. kNN has 20 more hits than XGBoost in the main comparison, with different feature representations.
+### Slide 24. Which product details help? (0:43)
+
+Keep the same folds and logistic regression setting (`C=2`) when adding inputs.
+
+| Cumulative inputs | Hits out of 6,637 | Hit@2 |
+|---|---:|---:|
+| Product category | 4,534 | 68.31% |
+| Add product name | 5,325 | 80.23% |
+| Add visual product description | 5,415 | 81.59% |
+
+Product name adds the largest gain. Appearance text adds 90 hits. Logistic regression and kNN use the TF-IDF text features directly. Gini and XGBoost receive the same PCA-reduced text features plus the category. Click to reveal the model comparison. Each test notice contributes once to pooled Hit@2. [Feature comparison](recall_audit/02_危险分类评估.ipynb)
 
 | Model | Hits out of 6,637 | Hit@2 | micro-F1 for backup |
 |---|---:|---:|---:|
 | Category frequency | 4,526 | 68.19% | 0.4546 |
-| Gini decision tree | 4,711 | 70.98% | 0.4731 |
-| kNN | 5,337 | 80.41% | 0.5361 |
-| XGBoost | 5,317 | 80.11% | 0.5340 |
+| Gini decision tree | 4,672 | 70.39% | 0.4693 |
+| kNN | 5,275 | 79.48% | 0.5298 |
 | TF-IDF logistic regression | 5,415 | 81.59% | 0.5438 |
-| Soft voting | 5,450 | 82.12% | 0.5474 |
+| XGBoost | 5,125 | 77.22% | 0.5147 |
+| Soft voting | 5,419 | 81.65% | 0.5442 |
 
-Hit@2 means at least one of the two predicted hazard labels matches a reference label. Transition to a concrete component, “The model suggests FALLING. Which part of the bicycle should we inspect?” [Classifier results](recall_audit/02_危险分类评估.ipynb) · [XGBoost paper](https://arxiv.org/abs/1603.02754)
+### Slide 25. Explain the differences by reference hazard (0:45)
 
-### 10. From FALLING to the top-tube hinge (1:05)
+- Each line shows the share of a reference hazard recovered in the top two suggestions. Relative to category frequency, `FIRE` rises from 1,373/1,649 to 1,579/1,649 with XGBoost. `CRASH` rises from 352/427 to 394/427 with soft voting, and `IMPACT` goes from 182/483 to 261/483 with logistic regression.
+- kNN uses similarity-weighted votes from historical notices. On the same inputs and folds, XGBoost gains 453 hits over a single Gini tree. Soft voting combines 75% logistic and 25% XGBoost scores in each fold. It gains 102 notices and loses 98 compared with logistic regression.
+- The electrical products and home appliances `FIRE` pattern also appears in RECALL-MM. Move from hazard labels to component and failure terms in the underlying notices. [Classifier results](recall_audit/02_危险分类评估.ipynb) · [XGBoost paper](https://arxiv.org/abs/1603.02754) · [RECALL-MM, Figure 3](https://arxiv.org/html/2503.23213v1#S4.SS2)
 
-1. Show the held-out Tern notice 13-231. Soft voting predicts `CRASH` and `FALLING`. The reference label is `FALLING`.
-2. In that fold's training reference set, keep transportation notices whose names contain bicycle or bicycles, with usable appearance text and one source row. FALLING occurs in 7/7 notices that mention folding or a hinge and 102/151 of the others. Seven cases are a useful retrieval clue with a small denominator.
-3. Reveal the official hazard statement. It identifies possible cracking at the hinge on the top tube. For a similar folding design, ask whether the hinge region can crack under repeated loading. [Held-out case and evidence](recall_audit/02_危险分类评估.ipynb) · [Official Tern notice](https://www.cpsc.gov/Recalls/2013/Stile-Products-Recalls-Tern-Folding-Bicycles)
+### Slide 26. Trace appearance to the reason for recall (1:05)
 
-### 11. What can a design team take away? (0:45)
+1. Rank words and two-word phrases using TF-IDF. All 6,637 notices supply recall descriptions, and the 6,434 with raw appearance text supply the paired comparisons. Apriori counts whether terms occur in the same notice. Recheck the examples on the sentence-filtered version with 6,415 paired notices.
+2. Reveal the reference-label shares. In clothing recalls, `CHOKING` appears in 87/113 notices mentioning a drawstring versus 112/303 without that mention. The RECALL-MM label already covers children's clothing drawstring violations.
+3. Reveal the failure wording. Within `CHOKING` clothing, both **hood** and **drawstring** occur in the recall reason for 70/87 versus 13/112. CPSC notice 20-018 describes a hood cord catching or becoming entangled. Within `FALLING` furniture, **break** occurs in 64/130 recall descriptions with an appearance mention of **seat**, versus 32/137 without one. Notice 05-561 identifies a seat dowel that can break or slip out. [Full-collection analysis](recall_audit/02_危险分类评估.ipynb) · [RECALL-MM Appendix B](https://arxiv.org/html/2503.23213v1)
 
-- Historical notices help prioritize which hazard labels to consider. Product names add the largest measured improvement among the tested fields.
-- Official notices help identify which component to review. For similar air conditioner or heat pump designs, the Carrier notice points to possible overheating at the power-cord plug.
-- These results describe the catalog of historical recalls. Estimating field incident rates would require sales, exposure and incident data. Show each member's name and actual contribution. [Carrier official notice](https://www.cpsc.gov/Recalls/2017/carrier-expands-recall-of-packaged-terminal-air-conditioners-and-heat-pumps)
+### Slide 27. Key findings (0:25)
+
+Recap the workflow from recall reconciliation to association, clustering, classification and failure lookup. Electrical and appliance recalls show a concentration of FIRE. Product name adds 11.92 points to Hit@2 in the controlled experiment. The CPSC examples identify hood cords and seat connections for review.
+
+### Slide 28. Limitations and future work (0:24)
+
+Incident rates would require sales and exposure data. Check the generated captions against the CPSC notices, review shock-related wording in `OTHER`, and use model and date information to link repeated recalls such as the Samsung Note7 notices. Show individual contributions on slide 30. [Project workflow](OUTLINE_NEO.md)
 
 ## Backup slides
 
