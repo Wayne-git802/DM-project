@@ -1,0 +1,5 @@
+method,K,hits,hit_rate
+Apriori,1,3072,0.4628597258
+Category,1,3158,0.4758173874
+Category,2,4526,0.681934609
+Category,3,5229,0.787855959

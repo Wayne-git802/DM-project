@@ -1,0 +1,5 @@
+method,cluster,silhouette,sample,n,falls,precision,outside_keyword
+semantic,8,0.1249716803,whole cluster,376,200,0.5319148936,74
+semantic,8,0.1249716803,transport cluster,246,139,0.5650406504,13
+semantic,8,0.1249716803,keyword union,248,139,0.560483871,13
+semantic,8,0.1249716803,keyword then centroid,248,135,0.5443548387,9

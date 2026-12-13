@@ -1,0 +1,8 @@
+﻿Method,Notices matched,Hit@2,Micro-F1
+Global frequency,"2,687",40.49%,0.2698
+Category frequency,"4,526",68.19%,0.4546
+Gini decision tree,"4,672",70.39%,0.4693
+Cosine kNN,"5,275",79.48%,0.5298
+TF-IDF logistic regression,"5,415",81.59%,0.5438
+XGBoost,"5,125",77.22%,0.5147
+"Soft voting, 75/25","5,419",81.65%,0.5442

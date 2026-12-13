@@ -1,0 +1,9 @@
+﻿,Case,Appearance,Matched with term,Notices with term,Matched without term,Notices without term,With term,Without term,Lift in group
+0,Clothing. Drawstring to CHOKING,Raw appearance,87,113,112,303,0.77,0.37,1.609
+1,Clothing + CHOKING. Recall mentions drawstring and hood,Raw appearance,70,87,13,112,0.805,0.116,1.929
+2,Furniture. Seat to FALLING,Raw appearance,130,144,137,304,0.903,0.451,1.515
+3,Furniture + FALLING. Recall mentions break,Raw appearance,64,130,32,137,0.492,0.234,1.369
+4,Clothing. Drawstring to CHOKING,Filtered appearance,85,111,114,304,0.766,0.375,1.597
+5,Clothing + CHOKING. Recall mentions drawstring and hood,Filtered appearance,69,85,14,114,0.812,0.123,1.946
+6,Furniture. Seat to FALLING,Filtered appearance,130,144,136,302,0.903,0.45,1.514
+7,Furniture + FALLING. Recall mentions break,Filtered appearance,64,130,32,136,0.492,0.235,1.364

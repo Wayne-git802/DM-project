@@ -8,8 +8,8 @@
 |---|---|
 | [01 公告核对、找规律与分组](01_公告核对与字段关联.ipynb) | 用 6,637 份修订公告找出每类常见的危险。再只用品名和外观分组，揭开产品大类和危险标签核对组间差别。 |
 | [02 先查哪两个危险](02_危险分类评估.ipynb) | 比较提示数量和输入字段，在同一组五折评估分类器，再用全量召回记录挖掘外观、危险标签和失效措辞的关联。 |
-| [主工作流](../OUTLINE_NEO.md) | 按「先找规律、再评估提示、最后查部件」阅读，附有 A、B、C、家电子类与 D 的原实验结果。 |
-| [English presentation outline](../PPT_OUTLINE_EN.md) | Field glossary and slide-by-slide presentation notes. |
+| [03 集成学习扩展](03_集成学习扩展.ipynb) | 比较固定投票、调权投票、堆叠和排序模型。 |
+| [最终报告](../Group11_Submission/Group11_Report.pdf) · [完整运行说明](../README.md) | 按论文第 4–7 节顺序复现基线和补充实验。 |
 
 ## 一份公告与一个产品系列
 
@@ -49,4 +49,4 @@ python recall_audit/scripts/project_data.py dataset.json cpsc_api.json cpsc_list
 
 复建同时生成 `preprocessing_output/` 中的原始行清洗表、质量清单和早期实验交接表。质量清单中的 `source_row` 与公告核对日志的来源行号相同，可以从修订公告的 `source_rows` 回查。
 
-原 A/B/D 通过 `load_source()` 读取同版原始来源行，原 C 通过 `load_legacy_rows()` 读取交接表。这样原实验继续以原编号和大类为单位，新分类与聚类以官方公告为单位。
+最终论文以官方公告为分析单位。这里的 Notebook 保留各阶段分析过程，最终对照实验与补充验证请使用仓库根目录的 run.py。

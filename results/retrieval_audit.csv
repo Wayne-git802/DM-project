@@ -1,0 +1,726 @@
+id,official_name,fall,basic,expanded,cluster,tfidf,sbert,natural_Basic,natural_Expanded,natural_Cluster,natural_Basic + cluster,natural_Expanded + cluster,budget248_TF-IDF,budget248_Basic + TF-IDF,budget248_Expanded + TF-IDF,budget248_SBERT,budget248_Basic + SBERT,budget248_Expanded + SBERT
+00-061d,vanguard v-twin gasoline engines and plastic fuel filters,False,False,False,False,0.001789620208,0.1614719629,False,False,False,False,False,False,False,False,False,False,False
+00-138,burley-bravo™ bicycle trailers,False,True,True,False,0.05725328121,0.2576293349,True,True,False,True,True,True,True,True,False,True,True
+01-028,murray outrage go-karts,False,False,False,False,0.001085099785,0.1948196739,False,False,False,False,False,False,False,False,False,False,False
+01-037,kawasaki kx65 model year 2000 motorcycles,False,False,False,False,0.02910315774,0.4006696641,False,False,False,False,False,False,False,False,True,True,True
+01-065,kawasaki 2001 kx series motocross vehicles,False,False,False,True,0.04328097071,0.4230931699,False,False,True,True,True,True,True,True,True,True,True
+01-511,"gator utility vehicles, models 4x2 gators, 6x4 gators, and turf gators",False,False,False,False,0.01627161533,0.267079711,False,False,False,False,False,False,False,False,False,False,False
+01-142,magna equator mountain bicycles,True,True,True,True,0.1004591186,0.4847249985,True,True,True,True,True,True,True,True,True,True,True
+01-160b,giant-brand bicycle front forks,True,True,True,True,0.08968894286,0.3948795497,True,True,True,True,True,True,True,True,True,True,True
+01-522,solorider ateea model 32 golf carts,False,False,False,False,0.0009255431404,0.3414236307,False,False,False,False,False,False,False,False,True,False,False
+01-235,"2002 suzuki ""quadmaster 50"" youth atvs",False,False,False,False,0.006957807862,0.2140997946,False,False,False,False,False,False,False,False,False,False,False
+02-026,2001 diamondback xsl-race and xsl-pro mountain bicycles,False,True,True,True,0.07019133493,0.3182509542,True,True,True,True,True,True,True,True,True,True,True
+02-044,"2000, 2001 and 2002 polaris ""xpedition 425"" all-terrain vehicles (atvs)",False,False,False,False,0.007771351903,0.2303521633,False,False,False,False,False,False,False,False,False,False,False
+02-509,"2002 honda trx 450 fe/fm ""foreman"" atvs and trx 250 te/tm ""recon"" atvs",False,False,False,False,0.01011257774,0.2696938217,False,False,False,False,False,False,False,False,False,False,False
+02-081,midget racer mini-bicycle,False,True,True,True,0.1112343127,0.4316728115,True,True,True,True,True,True,True,True,True,True,True
+02-148,hitchhiker iii trailer bikes,False,False,True,True,0.2030482949,0.440718174,False,True,True,True,True,True,True,True,True,True,True
+02-536,club car ds golf cars and utility vehicles,False,False,False,False,0.005018391879,0.2010212839,False,False,False,False,False,False,False,False,False,False,False
+02-158,"slayer and ""edge"" rocky mountain bicycles",False,True,True,True,0.05560422642,0.2616344094,True,True,True,True,True,True,True,True,False,True,True
+02-183,"next ultra shock mountain bicycles with ""ballistic 105"" front suspension forks",False,True,True,True,0.1206128585,0.4641047716,True,True,True,True,True,True,True,True,True,True,True
+02-229,marin-brand mountain bikes with aluminum frames,True,False,True,True,0.05336879857,0.3727476895,False,True,True,True,True,True,True,True,True,True,True
+02-078,"arctic cat atvs with the following model names: 250, 300, 300 massey ferguson, 375, 400, 400i, 500, tbx 500 and 500i",False,False,False,False,0.006424844179,0.2598228455,False,False,False,False,False,False,False,False,False,False,False
+02-232,"arctic cat atvs with the following model names: 250, 300, 300 massey ferguson, 375, 400, 400i, 500, tbx 500 and 500i",False,False,False,False,0.008620236368,0.1917293668,False,False,False,False,False,False,False,False,False,False,False
+02-559,polaris 2002 pro x snowmobiles,False,False,False,False,0.005167039413,0.1966472268,False,False,False,False,False,False,False,False,False,False,False
+03-018,men's bicycles,True,True,True,True,0.07331402792,0.4488052726,True,True,True,True,True,True,True,True,True,True,True
+03-505,all-terrain vehicles (atvs),False,False,False,False,0.009577341737,0.2611999512,False,False,False,False,False,False,False,False,False,False,False
+03-512,2003 model year all-terrain vehicles (atvs),False,False,False,False,0.007331526606,0.2660396695,False,False,False,False,False,False,False,False,False,False,False
+03-517,"polaris 2003 ""predator"" atvs",False,False,False,False,0.005885273057,0.2318319082,False,False,False,False,False,False,False,False,False,False,False
+03-543,ski-doo® snowmobiles,False,False,False,False,0.004433577266,0.2193396688,False,False,False,False,False,False,False,False,False,False,False
+03-148,cosco arriva and turnabout infant car seats/carriers,True,False,False,False,0.0005155702275,0.0671364069,False,False,False,False,False,False,False,False,False,False,False
+03-542,"kawasaki kfx700 ""v-force"" atvs",False,False,False,False,0.008388058992,0.2793994546,False,False,False,False,False,False,False,False,False,False,False
+03-169,wolf bicycle forks,False,True,True,True,0.1133741828,0.4564246535,True,True,True,True,True,True,True,True,True,True,True
+04-506,raptor utility vehicles,False,False,False,False,0.01968530608,0.2341557145,False,False,False,False,False,False,False,False,False,False,False
+04-512,cub cadet series 7000 compact tractors,False,False,False,False,0,0.1853403151,False,False,False,False,False,False,False,False,False,False,False
+04-520,lynx hunting vehicles,False,False,False,False,0.02795851315,0.2110155821,False,False,False,False,False,False,False,False,False,False,False
+04-535,accessory skis for polaris snowmobiles,False,False,False,False,0.003190261235,0.1857556403,False,False,False,False,False,False,False,False,False,False,False
+04-113,"mongoose aluminum 20-inch-wheel ""d-xr al"" mountain bicycles",False,True,True,True,0.1213577207,0.4390635788,True,True,True,True,True,True,True,True,True,True,True
+04-545,john deere compact utility tractors,False,False,False,False,0.007748380364,0.2535046935,False,False,False,False,False,False,False,False,False,False,False
+04-164,"huffy ""cranbrook"" bicycles",False,True,True,True,0.1004214775,0.5178151131,True,True,True,True,True,True,True,True,True,True,True
+04-561,ratchet winch kits,False,False,False,False,0.002897784141,0.150576815,False,False,False,False,False,False,False,False,False,False,False
+04-207,"leoch electric scooters (also known as ""red dragon"" and ""e-scooter"")",False,False,False,False,0,0.374992609,False,False,False,False,False,False,False,False,True,True,True
+04-579,"eiger ""quadrunner"" atv by suzuki",False,False,False,False,0.004449028559,0.2502063513,False,False,False,False,False,False,False,False,False,False,False
+04-580,predator 500 all-terrain vehicles (atvs),False,False,False,False,0.005973146352,0.2240535915,False,False,False,False,False,False,False,False,False,False,False
+04-581,arctic cat snowmobiles,False,False,False,False,0.005266433308,0.2000392973,False,False,False,False,False,False,False,False,False,False,False
+04-220,"forte flyte os and ""weyless cf200"" carbon handlebars",False,False,False,True,0,0.2651107311,False,False,True,True,True,False,False,False,False,False,False
+04-585,"polaris ""sportsman 700 efi"" atvs",False,False,False,False,0.004574744342,0.2883541584,False,False,False,False,False,False,False,False,False,False,False
+05-501,ski-doo® 2004 mx z (e) 800 ho and gsx ltd (e) 800 ho snowmobiles,False,False,False,False,0.002973698405,0.2430540323,False,False,False,False,False,False,False,False,False,False,False
+05-502,"ski-doo® 2003 grand touring 800 sdi se; legend 800 sdi se ski-doo® 2004 legend 600 ho sdi se, se gt, sport and sport gt; legend 800 ho sdi se and se gt; mx z x, adrenaline and renegade x; gsx limited, limited 1+1, sport and sport 1+1 ski-doo® 2005 mx z renegade",False,False,False,False,0.007832242668,0.1686018109,False,False,False,False,False,False,False,False,False,False,False
+05-009,rainier mountain bicycles,False,True,True,True,0.1085544692,0.3875118494,True,True,True,True,True,True,True,True,True,True,True
+05-504,"polaris ""ranger 4x4"" utility vehicle",False,False,False,False,0.004936823924,0.2091287971,False,False,False,False,False,False,False,False,False,False,False
+05-506,salsa campeon bicycle forks,True,True,True,True,0.1187113984,0.4707614183,True,True,True,True,True,True,True,True,True,True,True
+05-039,"crossroads and ""perimeter"" handlebar bags",False,False,False,True,0.09161164266,0.3543397188,False,False,True,True,True,True,True,True,True,True,False
+05-507,manitou bicycle suspension forks,True,True,True,True,0.08616139414,0.3971771002,True,True,True,True,True,True,True,True,True,True,True
+05-508,john deere gator hpx utility vehicles,False,False,False,False,0.004628952224,0.2154799104,False,False,False,False,False,False,False,False,False,False,False
+05-512,kubota rtv900 utility vehicles,False,False,False,False,0.01063840012,0.2516525686,False,False,False,False,False,False,False,False,False,False,False
+05-521,2004-2005 eiger and vinson atvs,False,False,False,False,0.008417501825,0.2407930046,False,False,False,False,False,False,False,False,False,False,False
+05-522,"polaris ""900 fusion"" and ""900 rmk 151"" snowmobiles",False,False,False,False,0.0030857349,0.1865491867,False,False,False,False,False,False,False,False,False,False,False
+05-524,2005 kawasaki model klx110-a4 off-highway motorcycle,False,False,False,False,0.1350251948,0.3586415052,False,False,False,False,False,True,True,True,True,True,False
+05-525,suzuki 2005 model year dr-z110k5 off-road motorcycles,False,False,False,True,0.08709905834,0.4025554061,False,False,True,True,True,True,True,True,True,True,True
+05-530,bicycle seats,True,True,True,True,0.1161864413,0.3988790512,True,True,True,True,True,True,True,True,True,True,True
+05-539,2005 mach z® 995 and summit® 995 ski-doo® snowmobiles without functional electric starter,False,False,False,False,0.008304629723,0.1840701103,False,False,False,False,False,False,False,False,False,False,False
+05-102,shimano road racing bicycle brake inner cables,True,True,True,True,0.0875178731,0.2370379865,True,True,True,True,True,True,True,True,False,True,True
+05-113,electric scooters,True,False,False,False,0.001572556339,0.3539747596,False,False,False,False,False,False,False,False,True,True,False
+05-541,kolpin powersports 50cc and 90cc youth all terrain vehicles (atvs),False,False,False,False,0.00911245264,0.258761704,False,False,False,False,False,False,False,False,False,False,False
+05-543,1-x bicycle suspension seat post,False,True,True,True,0.04310074215,0.2412270308,True,True,True,True,True,True,True,True,False,True,True
+05-545,kawasaki brute force™ 750 4x4i all-terrain vehicle (atv),False,False,False,False,0.005802785491,0.260679841,False,False,False,False,False,False,False,False,False,False,False
+05-552,kawasaki prairie™ 700 4x4 all-terrain vehicles (atvs),False,False,False,False,0.007598007349,0.2762113214,False,False,False,False,False,False,False,False,False,False,False
+05-555,suzuki 2004-2005 model year vinson and 2005 kingquad atvs,False,False,False,False,0.003017186671,0.2690521479,False,False,False,False,False,False,False,False,False,False,False
+05-558,bombardier ds650 atvs,False,False,False,False,0.004491014537,0.3247762024,False,False,False,False,False,False,False,False,True,False,False
+05-562,yamaha raptor yfm660r atvs,False,False,False,False,0.009261816217,0.2515276074,False,False,False,False,False,False,False,False,False,False,False
+05-563,yamaha pw80 and tt-r90 off-road motorcycles and grizzly 125 atvs,False,False,False,False,0.02621895839,0.3402077258,False,False,False,False,False,False,False,False,True,False,False
+05-166,dimension bicycle road and mountain threadless handlebar stems,True,True,True,True,0.09615007049,0.3154317737,True,True,True,True,True,True,True,True,False,True,True
+05-575,polaris snowmobiles,False,False,False,False,0.02740069373,0.1884688735,False,False,False,False,False,False,False,False,False,False,False
+05-180,carter brothers fun-kart (go-kart),False,False,False,False,0.004068030419,0.1657308042,False,False,False,False,False,False,False,False,False,False,False
+05-193,razor™ electric scooters,True,False,False,False,0.01023198021,0.3202569783,False,False,False,False,False,False,False,False,True,False,False
+05-581,2005 nashbar lil' shadow tandem trailer,True,False,False,True,0.0849885183,0.3140437603,False,False,True,True,True,True,True,True,False,False,False
+05-205,yerf-dog go-karts,False,False,False,False,0.001672871058,0.242563948,False,False,False,False,False,False,False,False,False,False,False
+05-216,"all-terrain vehicle (atv) 9-inch wheels, with aluminum center section",False,False,False,False,0.004413994831,0.2780322134,False,False,False,False,False,False,False,False,False,False,False
+05-217,2003 rolf prima vigor and elan bicycle wheels (rear wheel only),True,True,True,True,0.1129780664,0.3955758214,True,True,True,True,True,True,True,True,True,True,True
+05-590,"polaris ""900 fusion"" ""900 rmk"" and ""900 switchback"" snowmobiles",False,False,False,False,0.003074314948,0.204626143,False,False,False,False,False,False,False,False,False,False,False
+05-591,suzuki 2004-2005 twinpeaks™ all-terrain vehicles (atvs),False,False,False,False,0.01130768609,0.2427914739,False,False,False,False,False,False,False,False,False,False,False
+05-237,kawasaki model year 2001-2005 prairie and brute force all-terrain vehicles (atvs),False,False,False,False,0.008271043413,0.2925379872,False,False,False,False,False,False,False,False,False,False,False
+05-592,2005 cypress and sedona bicycles,False,True,True,True,0.13275204,0.5211681128,True,True,True,True,True,True,True,True,True,True,True
+05-593,tidalforce s-750 high performance electric bicycles,True,True,True,True,0.08989101781,0.5607905388,True,True,True,True,True,True,True,True,True,True,True
+05-239,american classic road and mountain bike wheels,True,False,True,True,0.1381011471,0.4172800779,False,True,True,True,True,True,True,True,True,True,True
+05-241,"ritchey wcs - protocol, carbon, ds, ds aero, girder models (all rear wheels only)",True,False,False,True,0.08552953559,0.3662295043,False,False,True,True,True,True,True,True,True,True,True
+05-603,arctic cat prowler xt off-highway utility vehicle,False,False,False,False,0.006475926181,0.1975531578,False,False,False,False,False,False,False,False,False,False,False
+06-501,bombardier outlander 800 h.o. xt atvs,False,False,False,False,0.008687205279,0.2510159612,False,False,False,False,False,False,False,False,False,False,False
+06-503,polaris snowmobiles,False,False,False,False,0.005872613738,0.2090632617,False,False,False,False,False,False,False,False,False,False,False
+06-506,"yamaha bruin 250, bruin 350 4wd and 2wd, big bear 400, kodiak 400, kodiak 450, and wolverine 450 atvs",False,False,False,False,0.006669981882,0.2492392361,False,False,False,False,False,False,False,False,False,False,False
+06-515,kawasaki 2005 model year brute force atvs,False,False,False,False,0.009072110221,0.2687926888,False,False,False,False,False,False,False,False,False,False,False
+06-516,honda model year 2005 and 2006 trx400ex atvs,False,False,False,False,0.003090206624,0.3076065779,False,False,False,False,False,False,False,False,False,False,False
+06-521,"certain model year 2006 ski-doo rev, rt, and rf snowmobiles",False,False,False,False,0.003294069024,0.1665109843,False,False,False,False,False,False,False,False,False,False,False
+06-522,"certain model year 2006 ski-doo rev500 ss, rev 600 ho, and rev 600 ho sdi snowmobiles",False,False,False,False,0.005048424141,0.1715636551,False,False,False,False,False,False,False,False,False,False,False
+06-525,kawasaki 2005-2006 model year mule 600 utility vehicles,False,False,False,False,0.009208824685,0.222299695,False,False,False,False,False,False,False,False,False,False,False
+06-069,f99 (force 99) bicycle handlebar stems,True,True,True,True,0.09680531303,0.2869378924,True,True,True,True,True,True,True,True,False,True,True
+06-102,"manco blazer fun-kart, sunright international go-karts",False,False,False,False,0.002290360238,0.2552216053,False,False,False,False,False,False,False,False,False,False,False
+06-534,suzuki 2005 model year eiger atvs,False,False,False,False,0.004121682389,0.278178215,False,False,False,False,False,False,False,False,False,False,False
+06-542,ski-doo® model year 2005 and 2006 mach z® and model year 2006 mx z renegade 1000 snowmobiles,False,False,False,False,0.003473000632,0.1703595519,False,False,False,False,False,False,False,False,False,False,False
+06-545,polaris snowmobiles with electric starts and models with electric start kits,False,False,False,False,0.004174424266,0.2139722407,False,False,False,False,False,False,False,False,False,False,False
+06-547,arctic cat snowmobiles,False,False,False,False,0.003171777869,0.2119820714,False,False,False,False,False,False,False,False,False,False,False
+06-553,arctic cat prowler xt off-highway utility vehicle,False,False,False,False,0.007713597348,0.1841711551,False,False,False,False,False,False,False,False,False,False,False
+06-560,suzuki 2006 model year quadracer atvs,False,False,False,False,0.001865410654,0.3164378703,False,False,False,False,False,False,False,False,False,False,False
+06-195,bicycles with sw carbon stem with magnesium faceplate,True,True,True,True,0.0708992653,0.3406522274,True,True,True,True,True,True,True,True,True,True,True
+06-561,bombardier model year 2006 outlander 650 and 800 atvs and can-am model year 2007 outlander 650 atvs,False,False,False,False,0.008193454579,0.2556892931,False,False,False,False,False,False,False,False,False,False,False
+06-207,lawn tractors,False,False,False,False,0.001791375387,0.1842041612,False,False,False,False,False,False,False,False,False,False,False
+06-209,shimano quick release device,True,False,False,True,0.04582260744,0.1882635653,False,False,True,True,True,True,True,True,False,False,False
+06-564,conventional and integrated lite headsets,False,False,False,True,0.06126518055,0.2476300299,False,False,True,True,True,True,True,True,False,False,False
+06-566,suzuki 2006 model year eiger atvs,False,False,False,False,0.002271484253,0.3094274402,False,False,False,False,False,False,False,False,False,False,False
+06-567,john deere 3000 twenty series and 4000 twenty series open station compact utility tractors,False,False,False,False,0.001342083855,0.228073597,False,False,False,False,False,False,False,False,False,False,False
+06-258,segway personal transporter (pt) [also known as the segway human transporter (ht)],True,False,False,False,0.01813735782,0.2134608179,False,False,False,False,False,False,False,False,False,False,False
+06-582,kawasaki mule utility vehicles,False,False,False,False,0.01213483931,0.2127327621,False,False,False,False,False,False,False,False,False,False,False
+07-008,arc lithium-ion bicycle light batteries,False,True,True,False,0.04683417723,0.2469039857,True,True,False,True,True,True,True,True,False,True,True
+07-504,kawasaki 2007 model year bayou 250 all terrain vehicles,False,False,False,False,0.005237419373,0.2399916351,False,False,False,False,False,False,False,False,False,False,False
+07-027,warn atv and utility vehicle winch kits,False,False,False,False,0.00628938358,0.2211926579,False,False,False,False,False,False,False,False,False,False,False
+07-515,nos kits for snowmobiles and atvs,False,False,False,False,0.003991649687,0.06422694027,False,False,False,False,False,False,False,False,False,False,False
+07-517,cannondale 2007 model road bicycles,True,True,True,True,0.1018775296,0.5124570131,True,True,True,True,True,True,True,True,True,True,True
+07-523,arctic cat 90cc dvx and utility model all-terrain vehicles (atvs),False,False,False,False,0.01309926446,0.3191463947,False,False,False,False,False,False,False,False,True,False,False
+07-525,honda model year 2006 trx450er/r atvs,False,False,False,False,0.002752193784,0.2549357116,False,False,False,False,False,False,False,False,False,False,False
+07-537,suzuki 2007 model year quadsport z90 atvs,False,False,False,False,0.007817684772,0.2834208906,False,False,False,False,False,False,False,False,False,False,False
+07-538,radius triple clamps sold for use with motocross motorcycles,False,False,False,True,0.03288546655,0.2882960737,False,False,True,True,True,False,False,False,False,False,False
+07-142,triax pk7 and vertical pk7 bicycles,False,True,True,True,0.135212564,0.4219695032,True,True,True,True,True,True,True,True,True,True,True
+07-543,"model year 2006 fs classic, fs touring, fst classic, fst touring and fst switchback snowmobiles",False,False,False,False,0.004721705081,0.2020920515,False,False,False,False,False,False,False,False,False,False,False
+07-544,long chang lion 90cc all-terrain vehicles (atvs),False,False,False,False,0.00817892229,0.2922454476,False,False,False,False,False,False,False,False,False,False,False
+07-194,off-road motorcycles,False,False,False,False,0.04879285431,0.4653382003,False,False,False,False,False,True,True,True,True,True,True
+07-552,polaris model year 2006 hawkeye 2x4 and hawkeye 4x4 atvs,False,False,False,False,0.007840387114,0.264401108,False,False,False,False,False,False,False,False,False,False,False
+07-553,polaris model year 2006 hawkeye 2x4 and hawkeye 4x4 atvs,False,False,False,False,0.008032713284,0.2629175782,False,False,False,False,False,False,False,False,False,False,False
+07-206,bicycles with carbon cranksets,True,True,True,True,0.0461727772,0.3257057071,True,True,True,True,True,True,True,True,True,True,True
+07-560,"polaris ""outlaw 525"" atvs",False,False,False,False,0.01000991988,0.2828651071,False,False,False,False,False,False,False,False,False,False,False
+07-561,kawasaki kfx450r all-terrain vehicles (atvs),False,False,False,False,0.008731794737,0.2558583915,False,False,False,False,False,False,False,False,False,False,False
+07-242,190 radial brake master cylinders (used on off-road motorcyles),False,False,False,True,0.0482800024,0.3052544594,False,False,True,True,True,True,True,True,False,False,False
+07-260,2007 raleigh cadent bicycles with carbonage carbon forks,True,True,True,True,0.1048387433,0.4421185553,True,True,True,True,True,True,True,True,True,True,True
+07-566,"golf cars; rough terrain vehicles; and hospitality, utility & transport vehicles",False,False,False,False,0.007890706063,0.188943997,False,False,False,False,False,False,False,False,False,False,False
+07-576,ohalee fa-a70 youth atvs,False,False,False,False,0.003708829085,0.2888669372,False,False,False,False,False,False,False,False,False,False,False
+08-027,oro disc brakes used on bicycles,False,True,True,True,0.05997458715,0.2377875298,True,True,True,True,True,True,True,True,False,True,True
+08-028,"2007 huffy ""howler"" and ""highland"" bicycles",True,True,True,True,0.1552093652,0.4408380985,True,True,True,True,True,True,True,True,True,True,True
+08-505,2007 model year pz50 snowmobiles,False,False,False,False,0.002699754206,0.1942789257,False,False,False,False,False,False,False,False,False,False,False
+08-506,rocky mountain-solo bicycles,True,True,True,True,0.1078256671,0.533839047,True,True,True,True,True,True,True,True,True,True,True
+08-509,john deere gator utility vehicles,False,False,False,False,0.02853036901,0.2499679476,False,False,False,False,False,False,False,False,False,False,False
+08-040,reynolds ul bicycle forks,True,True,True,True,0.07534998638,0.4198676646,True,True,True,True,True,True,True,True,True,True,True
+08-516,snowmobiles,False,False,False,False,0.005240075027,0.2516868114,False,False,False,False,False,False,False,False,False,False,False
+08-518,baja atvs,False,False,False,False,0.008045840904,0.2763766646,False,False,False,False,False,False,False,False,False,False,False
+08-521,model year 2008 polaris ranger rzr 800 efi utility vehicles,False,False,False,False,0.01308177238,0.2485806644,False,False,False,False,False,False,False,False,False,False,False
+08-527,ski-doo® model year 2008 mxz x 600 rs snowmobiles,False,False,False,False,0.003295660382,0.1808907241,False,False,False,False,False,False,False,False,False,False,False
+08-532,2006-2008 model year mxu 500 all terrain vehicles,False,False,False,False,0.008137689596,0.2826827168,False,False,False,False,False,False,False,False,False,False,False
+08-156,"instep ""pathfinder,"" schwinn ""run about,"" and mongoose ""alley cat"" trailer bicycles",True,True,True,True,0.1254180381,0.3786651492,True,True,True,True,True,True,True,True,True,True,True
+08-535,model year 2007 honda trx 500 atvs,False,False,False,False,0.001326666541,0.2636792064,False,False,False,False,False,False,False,False,False,False,False
+08-536,john deere compact utility tractors,False,False,False,False,0.001746920006,0.2365250289,False,False,False,False,False,False,False,False,False,False,False
+08-193,polaris all-terrain vehicles (atvs),False,False,False,False,0.008437849027,0.2793931961,False,False,False,False,False,False,False,False,False,False,False
+08-547,"select ""outlaw irs"" atvs, model year 2006-2008",False,False,False,False,0.009520941835,0.2289662659,False,False,False,False,False,False,False,False,False,False,False
+08-548,kawasaki klx140 off-road motorcycles,False,False,False,False,0.08276828602,0.4618644416,False,False,False,False,False,True,True,True,True,True,True
+08-570,model year 2008 honda trx500 atvs,False,False,False,False,0.00272562336,0.2631226778,False,False,False,False,False,False,False,False,False,False,False
+08-262,twister hammerhead dune buggies,False,False,False,False,0.00606270284,0.194725126,False,False,False,False,False,False,False,False,False,False,False
+08-574,ski-doo snowmobiles,False,False,False,False,0.02488507996,0.2100915015,False,False,False,False,False,False,False,False,False,False,False
+08-583,cub cadet 4x4 efi volunteer utility vehicles,False,False,False,False,0.009726784785,0.278737545,False,False,False,False,False,False,False,False,False,False,False
+08-585,ski-doo® snowmobiles,False,False,False,False,0.006092371392,0.1826997697,False,False,False,False,False,False,False,False,False,False,False
+08-306,pro taper clamp kits used with off-road motorcycles,False,False,False,True,0.02255063734,0.2949071527,False,False,True,True,True,False,False,False,False,False,False
+08-586,bush hog off-road utility vehicles,False,False,False,False,0.007181485185,0.2301198542,False,False,False,False,False,False,False,False,False,False,False
+08-589,2008 model year kfx 50 and kfx 90 youth atvs,False,False,False,False,0.001556820912,0.297914952,False,False,False,False,False,False,False,False,False,False,False
+08-590,2008 model year mongoose youth atvs,False,False,False,False,0.002379519867,0.3094393611,False,False,False,False,False,False,False,False,False,False,False
+08-591,rxv golf cars,True,False,False,False,0.003618236276,0.2099651694,False,False,False,False,False,False,False,False,False,False,False
+08-321,sunringlé ringle hollow quick release devices for bicycles,True,True,True,True,0.09787896155,0.329254508,True,True,True,True,True,True,True,True,True,True,True
+08-593,"550 lx, trail touring, and trail touring deluxe snowmobiles",False,False,False,False,0.02142507217,0.2491053939,False,False,False,False,False,False,False,False,False,False,False
+08-595,model year 2007-2008 trx 420 rancher atvs,False,False,False,False,0.004912394455,0.2702000141,False,False,False,False,False,False,False,False,False,False,False
+08-337,amsterdam bicycles,False,True,True,True,0.09577861993,0.5105692148,True,True,True,True,True,True,True,True,True,True,True
+08-368,wolf sl carbon fiber bicycle forks,False,True,True,True,0.1017612466,0.3870731592,True,True,True,True,True,True,True,True,True,True,True
+08-385,deda forza bicycle handlebar stems,False,True,True,True,0.06127348263,0.2919509709,True,True,True,True,True,True,True,True,False,True,True
+08-606,john deere gator xuv 620i utility vehicles,False,False,False,False,0.006239636588,0.2354190052,False,False,False,False,False,False,False,False,False,False,False
+08-610,ski-doo® snowmobiles,False,False,False,False,0.0250103755,0.1965456605,False,False,False,False,False,False,False,False,False,False,False
+09-022,shimano dura ace carbon clincher wheels for bicycles,True,True,True,True,0.08607097382,0.3576672077,True,True,True,True,True,True,True,True,True,True,True
+09-708,honda off-road competition motorcycles,False,False,False,False,0.04124291894,0.3775954843,False,False,False,False,False,True,False,False,True,True,True
+09-045,dinotte lighting lithium-ion batteries used with bicycle lights,False,True,True,True,0.1201337226,0.3271438479,True,True,True,True,True,True,True,True,True,True,True
+09-713,model year 2009 arctic cat mountain cat and crossfire snowmobiles,False,False,False,False,0.002354023519,0.2091631889,False,False,False,False,False,False,False,False,False,False,False
+09-082,bicycles using rockshox domain 302 and 318 bicycle forks,False,True,True,True,0.07059808779,0.2997069359,True,True,True,True,True,True,True,True,False,True,True
+09-116,bicycles with r-sys front wheel rims,True,True,True,True,0.09050066134,0.4355823398,True,True,True,True,True,True,True,True,True,True,True
+09-125,bicycle forks,False,True,True,True,0.2095385527,0.4712176919,True,True,True,True,True,True,True,True,True,True,True
+09-721,all-terrain vehicles (atvs),False,False,False,False,0.01034587393,0.3023315072,False,False,False,False,False,False,False,False,False,False,False
+09-135,handlebar stems used on salsa bicycles,True,True,True,True,0.08252580536,0.3260256648,True,True,True,True,True,True,True,True,True,True,True
+09-142,off-road dirt bike connecting rods or crankshaft assemblies,False,False,True,False,0.0575671732,0.1986911893,False,True,False,False,True,True,True,True,False,False,True
+09-155,"2009 six 5, six 6, six carbon 5, six carbon 6 bicycles",True,True,True,True,0.2112677011,0.5138335228,True,True,True,True,True,True,True,True,True,True,True
+09-735,polaris snowmobiles,False,False,False,False,0.005333367172,0.1081743389,False,False,False,False,False,False,False,False,False,False,False
+09-197,specialized 2009 model bicycles,True,True,True,True,0.06863607827,0.323929131,True,True,True,True,True,True,True,True,True,True,True
+09-198,roubaix comp roubaix pro bicycles,True,True,True,True,0.1519304016,0.3616172075,True,True,True,True,True,True,True,True,True,True,True
+09-740,off-road motorcycles,False,False,False,False,0.04815764338,0.4479298294,False,False,False,False,False,True,True,True,True,True,True
+09-214,2008 model year dahon and rei novara folding bicycles,True,True,True,True,0.0646650231,0.4059430957,True,True,True,True,True,True,True,True,True,True,True
+09-742,fushin atvs,False,False,False,False,0.0005874745949,0.2724273205,False,False,False,False,False,False,False,False,False,False,False
+09-743,2009 widetrak snowmobiles and engine block and battery heaters,False,False,False,False,0.003772748806,0.1678863764,False,False,False,False,False,False,False,False,False,False,False
+09-223,norco bicycle frames,True,True,True,True,0.1128643571,0.4510960579,True,True,True,True,True,True,True,True,True,True,True
+09-224,bicycles with jd suspension forks,False,True,True,True,0.09599954372,0.4852971435,True,True,True,True,True,True,True,True,True,True,True
+09-234,2005 novara trionfo bicycles,True,True,True,True,0.1288598302,0.4777052104,True,True,True,True,True,True,True,True,True,True,True
+09-748,2009 polaris assault model snowmobiles,False,False,False,False,0.01486742398,0.1918927729,False,False,False,False,False,False,False,False,False,False,False
+09-762,"2009 polaris ranger ""crew"" and ""6x6"" side-by-side recreational vehicles",False,False,False,False,0.01307499509,0.2560147643,False,False,False,False,False,False,False,False,False,False,False
+09-342,10-speed sram bicycle chains with powerlock connector links,True,True,True,True,0.07023888121,0.3320145905,True,True,True,True,True,True,True,True,True,True,True
+09-772,john deere compact utility tractors,False,False,False,False,0.002423227874,0.2238042504,False,False,False,False,False,False,False,False,False,False,False
+10-009,schwalbe ultremo r bicycle tires,True,True,True,True,0.1061490582,0.443025589,True,True,True,True,True,True,True,True,True,True,True
+10-011,2009 model electra bicycles with front trays or baskets,True,True,True,True,0.09843021492,0.4296064973,True,True,True,True,True,True,True,True,True,True,True
+10-702,model year 2009 zero x and zero mx off-road motorcycles,False,False,False,False,0.03952314199,0.4175069332,False,False,False,False,False,False,False,False,True,True,True
+10-015,classic buggies,False,False,False,False,0.00517800348,0.2210738063,False,False,False,False,False,False,False,False,False,False,False
+10-705,arctic cat snowmobiles,False,False,False,False,0.00415988388,0.2055518031,False,False,False,False,False,False,False,False,False,False,False
+10-038,bicycles with ea30 stems,True,True,True,True,0.06012350533,0.2670426071,True,True,True,True,True,True,True,True,False,True,True
+10-708,model year 2010 can-am® atvs,False,False,False,False,0.003311864044,0.3060116172,False,False,False,False,False,False,False,False,False,False,False
+10-713,2009-2010 polaris all-terrain vehicles (atvs),False,False,False,False,0.008647311035,0.2664707303,False,False,False,False,False,False,False,False,False,False,False
+10-719,2009 model year fx10 snowmobiles,False,False,False,False,0.002903260523,0.1777688712,False,False,False,False,False,False,False,False,False,False,False
+10-730,hyland bicycles and carbon bicycle forks,True,True,True,True,0.1410447241,0.4325437248,True,True,True,True,True,True,True,True,True,True,True
+10-732,brp ski-doo snowmobiles,False,False,False,False,0.003812200647,0.2013924271,False,False,False,False,False,False,False,False,False,False,False
+10-733,yamaha all-terrain vehicles (atvs),False,False,False,False,0.007984893828,0.2606526017,False,False,False,False,False,False,False,False,False,False,False
+10-221,chopper-style bicycles,True,True,True,True,0.1155826817,0.523140192,True,True,True,True,True,True,True,True,True,True,True
+10-231,bycicle frame,False,False,False,True,0.1050617085,0.453017801,False,False,True,True,True,True,True,True,True,True,True
+10-242,utility sled tow hitch,False,False,False,False,0.001944263515,0.126084432,False,False,False,False,False,False,False,False,False,False,False
+10-740,brp ski-doo® snowmobiles,False,False,False,False,0.005050228923,0.1956884116,False,False,False,False,False,False,False,False,False,False,False
+10-290,"2009 felt model b12, b16 and s32 road bicycles",True,True,True,True,0.1318740936,0.5264623165,True,True,True,True,True,True,True,True,True,True,True
+10-747,suzuki quadsport atvs,False,False,False,False,0.06601376013,0.3399979472,False,False,False,False,False,True,True,True,True,False,False
+10-296,2010 redline conquest cyclocross bicycles and framesets,True,True,True,True,0.1276144908,0.4191398919,True,True,True,True,True,True,True,True,True,True,True
+10-750,kawasaki 2010 klx110 off-road motorcycles,False,False,False,False,0.03357228947,0.416297853,False,False,False,False,False,False,False,False,True,True,True
+10-756,quickie® shark bikes,False,False,True,True,0.1278212003,0.3979207575,False,True,True,True,True,True,True,True,True,True,True
+11-010,revl carbon bicycle brakes,True,True,True,True,0.08747860795,0.3916481435,True,True,True,True,True,True,True,True,True,True,True
+11-708,"golf cars and hospitality, utility and transport vehicles",False,False,False,False,0.01668657334,0.2315381318,False,False,False,False,False,False,False,False,False,False,False
+11-045,full speed ahead bb30 gossamer crank sets installed on numerous makes of bicycles,False,True,True,True,0.07555155771,0.3012884557,True,True,True,True,True,True,True,True,False,True,True
+11-709,ski-doo® snowmobiles,False,False,False,False,0.004361617536,0.2029004842,False,False,False,False,False,False,False,False,False,False,False
+11-710,cub cadet volunteer utility vehicles,False,False,False,False,0.01023580861,0.232251063,False,False,False,False,False,False,False,False,False,False,False
+11-715,snowmobiles,False,False,False,False,0.006992152433,0.2518874407,False,False,False,False,False,False,False,False,False,False,False
+11-140,novara fusion bicycles,True,True,True,True,0.1156335005,0.4374813437,True,True,True,True,True,True,True,True,True,True,True
+11-166,rocky mountain bicycles,True,True,True,True,0.08338280391,0.5185057521,True,True,True,True,True,True,True,True,True,True,True
+11-727,suzuki kingquad atvs,False,False,False,False,0.006745491047,0.2602804303,False,False,False,False,False,False,False,False,False,False,False
+11-728,suzuki quadsport atvs,False,False,False,False,0.007138110218,0.3026250303,False,False,False,False,False,False,False,False,False,False,False
+11-241,carrier rack for mounting over front bicycle wheel,True,True,True,True,0.05813088137,0.3177992105,True,True,True,True,True,True,True,True,False,True,True
+11-752,"john deere x300, x300r and x304 series tractors",False,False,False,False,0.0008887921815,0.1647878587,False,False,False,False,False,False,False,False,False,False,False
+11-330,bicycles with advanced group carbon forks,True,True,True,True,0.1215811146,0.4479622245,True,True,True,True,True,True,True,True,True,True,True
+11-331,bicycles,True,True,True,True,0.068783729,0.4618876576,True,True,True,True,True,True,True,True,True,True,True
+12-022,bad boy buggies off-road utility vehicles,False,False,False,False,0.009572127749,0.2342505157,False,False,False,False,False,False,False,False,False,False,False
+12-024,trek 2012 fx and district bicycles,True,True,True,True,0.1776514605,0.4920696318,True,True,True,True,True,True,True,True,True,True,True
+12-704,arctic cat all-terrain vehicles,False,False,False,False,0.007155892693,0.2197927237,False,False,False,False,False,False,False,False,False,False,False
+12-706,golf cars,False,False,False,False,0.005796698528,0.1719836295,False,False,False,False,False,False,False,False,False,False,False
+12-056,"txt golf cars, cushman shuttle vehicles and bad boy off-road utility vehicles",False,False,False,False,0.008255709593,0.2273141146,False,False,False,False,False,False,False,False,False,False,False
+12-708,arctic cat snowmobiles,False,False,False,False,0.005370213942,0.2039019465,False,False,False,False,False,False,False,False,False,False,False
+12-709,can-am atvs,False,False,False,False,0.00689541301,0.2643454671,False,False,False,False,False,False,False,False,False,False,False
+12-085,chariot bicycle trailers and bicycle trailer conversion kits,False,True,True,True,0.1220681444,0.3463197947,True,True,True,True,True,True,True,True,True,True,True
+12-088,2012 model year giant defy advanced and avail advanced bicycles,True,True,True,True,0.1164132586,0.5549910069,True,True,True,True,True,True,True,True,True,True,True
+12-713,utility vehicle,False,False,False,False,0.01064503241,0.2295621634,False,False,False,False,False,False,False,False,False,False,False
+12-715,"golf, service and utility vehicles",False,False,False,False,0.007200715463,0.1873539835,False,False,False,False,False,False,False,False,False,False,False
+12-096,2012 bicycles with advanced group carbon forks,True,True,True,True,0.07798231749,0.4190475643,True,True,True,True,True,True,True,True,True,True,True
+12-716,arctic cat snowmobiles,False,False,False,False,0.02332957827,0.1980353892,False,False,False,False,False,False,False,False,False,False,False
+12-112,fuji saratoga women's bicycles,True,True,True,True,0.07967201717,0.4641993642,True,True,True,True,True,True,True,True,True,True,True
+12-113,mountain bicycle handlebar stem,True,True,True,True,0.07238442055,0.2559302449,True,True,True,True,True,True,True,True,False,True,True
+12-722,all-terrain vehicle (atv),False,False,False,False,0.005631533777,0.2620561719,False,False,False,False,False,False,False,False,False,False,False
+12-723,latch for utility vehicle door,False,False,False,False,0.005480818777,0.07070419937,False,False,False,False,False,False,False,False,False,False,False
+12-125,bicycle brake cables for road bikes,True,True,True,True,0.1785635361,0.3292200565,True,True,True,True,True,True,True,True,True,True,True
+12-727,utility vehicles,False,False,False,False,0.01076335044,0.2474753857,False,False,False,False,False,False,False,False,False,False,False
+12-729,utility and transport vehicles,False,False,False,False,0.008510822185,0.209601,False,False,False,False,False,False,False,False,False,False,False
+12-150,"baja motorsports dr50, dr70 baja dirt bikes",False,False,True,True,0.1850547889,0.4027869105,False,True,True,True,True,True,True,True,True,True,True
+12-151,bicycle brake levers,False,True,True,True,0.04462781787,0.2447339892,True,True,True,True,True,True,True,True,False,True,True
+12-731,teryx recreational off-highway vehicles,False,False,False,False,0.02935056509,0.2558242977,False,False,False,False,False,False,False,False,False,False,False
+12-183,4za threadless carbon bicycle handlebar stems,True,True,True,True,0.07530172238,0.2886448503,True,True,True,True,True,True,True,True,False,True,True
+12-202,tricruiser electric-powered adult tricycles,True,False,False,True,0.03975371379,0.423219353,False,False,True,True,True,False,False,False,True,True,True
+12-207,catbike musashi recumbent bicycle,False,True,True,True,0.08405169664,0.4317675829,True,True,True,True,True,True,True,True,True,True,True
+12-741,golf cars and transport vehicles,False,False,False,False,0.00802716676,0.2008908689,False,False,False,False,False,False,False,False,False,False,False
+12-745,teryx4 recreational off-highway vehicles,False,False,False,False,0.01327734736,0.2616060078,False,False,False,False,False,False,False,False,False,False,False
+12-257,bicycle brakes,True,True,True,True,0.05478759022,0.3174163699,True,True,True,True,True,True,True,True,False,True,True
+12-272,"various models of huffy, iron horse, mongoose, northwoods, pacific, razor and schwinn bicycles",True,True,True,True,0.09049365657,0.484914571,True,True,True,True,True,True,True,True,True,True,True
+12-748,golf cars and utility vehicles,False,False,False,False,0.008823808006,0.2105805278,False,False,False,False,False,False,False,False,False,False,False
+12-281,bicycles,True,True,True,True,0.1096157306,0.5319895744,True,True,True,True,True,True,True,True,True,True,True
+13-701,off-road utility vehicle,False,False,False,False,0.009254391814,0.1855916232,False,False,False,False,False,False,False,False,False,False,False
+13-703,bicycle wheel rim tape,True,True,True,True,0.1011123187,0.2728770673,True,True,True,True,True,True,True,True,False,True,True
+13-038,tikit folding bicycles,True,True,True,True,0.1276391142,0.4118429422,True,True,True,True,True,True,True,True,True,True,True
+13-706,utility vehicles,False,False,False,False,0.007822809155,0.2316062748,False,False,False,False,False,False,False,False,False,False,False
+13-075,izoard xp bicycles,True,True,True,True,0.08653978364,0.4075610936,True,True,True,True,True,True,True,True,True,True,True
+13-711,snowmobiles,False,False,False,False,0.003252920947,0.2042330205,False,False,False,False,False,False,False,False,False,False,False
+13-712,arctic cat snowmobiles,False,False,False,False,0.003081198272,0.184636578,False,False,False,False,False,False,False,False,False,False,False
+13-716,2013 polaris ranger® 400 recreational off-highway vehicles,False,False,False,False,0.008514155071,0.2385161072,False,False,False,False,False,False,False,False,False,False,False
+13-718,can-am® commander side-by-side off-road vehicles,False,False,False,False,0.01262208354,0.230841428,False,False,False,False,False,False,False,False,False,False,False
+13-094,enduro motorcycles,False,False,False,False,0.02836913003,0.4565841854,False,False,False,False,False,False,False,False,True,True,True
+13-102,specialized bicycle components tarmac sl4 crux secteur road bicycles and frame sets,True,True,True,True,0.1112054911,0.4314320683,True,True,True,True,True,True,True,True,True,True,True
+13-103,can-am® commander side-by-side off road vehicles,False,False,False,False,0.01491654639,0.2380549312,False,False,False,False,False,False,False,False,False,False,False
+13-721,precedent golf and transport vehicles,False,False,False,False,0.006843246953,0.19689399,False,False,False,False,False,False,False,False,False,False,False
+13-723,ski-doo® snowmobiles,False,False,False,False,0.006036765878,0.2113241255,False,False,False,False,False,False,False,False,False,False,False
+13-125,motor scooters with hello kitty graphics,True,False,False,False,0.0216070421,0.3206034899,False,False,False,False,False,False,False,False,True,False,False
+13-126,motor scooters with monster high graphics,False,False,False,False,0.0007815844264,0.3391362727,False,False,False,False,False,False,False,False,True,False,False
+13-144,cargo bikes,False,False,True,True,0.1348781104,0.4661248624,False,True,True,True,True,True,True,True,True,True,True
+13-148,bicycle hydraulic disc brakes,False,True,True,True,0.0745253003,0.2400434017,True,True,True,True,True,True,True,True,False,True,True
+13-153,bugaboo americas cameleon3 strollers,True,False,False,False,0.001318867121,0.1606516987,False,False,False,False,False,False,False,False,False,False,False
+13-181,cervélo bicycles with aura pro handlebars,False,True,True,True,0.05446058901,0.3166763186,True,True,True,True,True,True,True,True,False,True,True
+13-185,surly pugsley bicycle forks,True,True,True,True,0.04595849977,0.3724213243,True,True,True,True,True,True,True,True,True,True,True
+13-203,competition/closed course and enduro motorcycles,False,False,False,True,0.09629668063,0.4079601765,False,False,True,True,True,True,True,True,True,True,True
+13-213,salsa bicycle forks,True,True,True,True,0.103102205,0.4254770279,True,True,True,True,True,True,True,True,True,True,True
+13-740,2011 polaris ranger rzr xp 900 recreational off-highway vehicles,False,False,False,False,0.008210655072,0.2337891459,False,False,False,False,False,False,False,False,False,False,False
+13-231,tern folding bicycles,True,True,True,True,0.09792891094,0.4212919474,True,True,True,True,True,True,True,True,True,True,True
+13-741,yamaha all-terrain vehicles (atvs),False,False,False,False,0.008022536046,0.2584405541,False,False,False,False,False,False,False,False,False,False,False
+13-261,giant brand bicycles and carbon seatposts,True,True,True,True,0.1236542341,0.368835628,True,True,True,True,True,True,True,True,True,True,True
+13-263,husqvarna closed course/competition off-road motorcycles,False,False,False,False,0.03337121047,0.4038717151,False,False,False,False,False,False,False,False,True,True,True
+13-747,john deere compact utility tractors,False,False,False,False,0.001243507418,0.2190651,False,False,False,False,False,False,False,False,False,False,False
+13-281,motorcycle training wheels,False,False,False,True,0.02922280311,0.3604455888,False,False,True,True,True,False,False,False,True,True,False
+13-289,disc brake calipers,False,False,False,True,0.05117265992,0.2439368218,False,False,True,True,True,True,True,True,False,False,False
+14-701,all-terrain vehicles (atvs),False,False,False,False,0.005794444565,0.269862771,False,False,False,False,False,False,False,False,False,False,False
+14-703,precedent golf and transport vehicles,False,False,False,False,0.01188216195,0.1807318032,False,False,False,False,False,False,False,False,False,False,False
+14-024,mini bike,False,False,True,True,0.1222095659,0.3648237288,False,True,True,True,True,True,True,True,True,True,True
+14-033,tailwind bicycle racks for trailercycles,True,True,True,True,0.0872910631,0.3543891609,True,True,True,True,True,True,True,True,True,True,True
+14-055,trek model year 2013 madone bicycles,False,True,True,True,0.1076477204,0.4653196633,True,True,True,True,True,True,True,True,True,True,True
+14-063,evolution 2013 mountain bike suspension forks,True,False,True,True,0.04861029904,0.2289198935,False,True,True,True,True,True,True,True,False,False,True
+14-073,2012 source eleven and source expert disc bicycles with supernova switchable dynamo front hubs,True,True,True,True,0.0726062444,0.387203604,True,True,True,True,True,True,True,True,True,True,True
+14-096,folding bicycles,True,True,True,True,0.1049289925,0.4303169549,True,True,True,True,True,True,True,True,True,True,True
+14-099,cervélo p5 bicycles with 3t aduro aero handlebars,False,True,True,True,0.06212736977,0.4570080638,True,True,True,True,True,True,True,True,True,True,True
+14-714,off-road motorcycles,False,False,False,False,0.02232317224,0.3746118546,False,False,False,False,False,False,False,False,True,True,True
+14-715,precedent i2 golf and transport vehicles,True,False,False,False,0.006684123369,0.196822226,False,False,False,False,False,False,False,False,False,False,False
+14-716,recreational off-highway vehicles,False,False,False,False,0.01233810446,0.2678326368,False,False,False,False,False,False,False,False,False,False,False
+14-717,yamaha competition off-road motorcycles,False,False,False,False,0.07664422359,0.4276239574,False,False,False,False,False,True,True,True,True,True,True
+14-127,spyre and spyre slc dual-piston mechanical disc brake calipers,False,False,False,True,0.06188537937,0.3375411928,False,False,True,True,True,True,True,True,True,False,False
+14-130,stromer st1 electric bicycles,False,True,True,True,0.1349993225,0.5701460838,True,True,True,True,True,True,True,True,True,True,True
+14-724,arctic cat prowler 500 hdx,False,False,False,False,0.0063604059,0.2318789065,False,False,False,False,False,False,False,False,False,False,False
+14-726,hustler and bigdog riding mowers,False,False,False,False,0.001524799301,0.253418684,False,False,False,False,False,False,False,False,False,False,False
+14-153,"golf cars, shuttles and off-road utility vehicles",False,False,False,False,0.009046928469,0.2231901735,False,False,False,False,False,False,False,False,False,False,False
+14-731,off-road motorcycles,False,False,False,False,0.05245715305,0.3923633099,False,False,False,False,False,True,True,True,True,True,True
+14-168,2014 cannondale tandem bicycles,False,True,True,True,0.1903842652,0.4108756185,True,True,True,True,True,True,True,True,True,True,True
+14-183,"bmc alpenchallenge, masschallenge and urbanchallenge bicycles with aprebic forks",True,True,True,True,0.1547769378,0.4407698512,True,True,True,True,True,True,True,True,True,True,True
+14-184,exmark quest zrt riding mowers,False,False,False,False,0.0007578238847,0.2217460126,False,False,False,False,False,False,False,False,False,False,False
+14-202,"2014 scott® speedster 30 and 40, and contessa speedster 25 and 35 road bicycles",True,True,True,True,0.1133071006,0.5041615367,True,True,True,True,True,True,True,True,True,True,True
+14-213,tern folding bicycles,True,True,True,True,0.1079093676,0.3991373479,True,True,True,True,True,True,True,True,True,True,True
+14-215,sr suntour forks on model year 2011 through 2013 scott and trek bicycles,False,True,True,True,0.1124923502,0.4402190447,True,True,True,True,True,True,True,True,True,True,True
+14-266,avant bicycles,True,True,True,True,0.1117509393,0.3613080978,True,True,True,True,True,True,True,True,True,True,True
+14-751,yamaha snowmobiles,False,False,False,False,0.00316551144,0.2047761977,False,False,False,False,False,False,False,False,False,False,False
+14-753,arctic cat wildcat trail and wildcat trail xt side by side,False,False,False,False,0.008674792613,0.2109948546,False,False,False,False,False,False,False,False,False,False,False
+14-281,bad boy buggies off-road vehicles,False,False,False,False,0.007009213079,0.2911568284,False,False,False,False,False,False,False,False,False,False,False
+14-285,hardwall fuel curb hose,False,False,False,False,0.001324260097,0.0374766551,False,False,False,False,False,False,False,False,False,False,False
+15-701,all-terrain vehicles,False,False,False,False,0.01007403078,0.2885789573,False,False,False,False,False,False,False,False,False,False,False
+15-706,recreational off-highway vehicles,False,False,False,False,0.008794618585,0.2542729378,False,False,False,False,False,False,False,False,False,False,False
+15-707,brigg & stratton snapper rear engine riding mower,False,False,False,False,0.001565367246,0.1902522445,False,False,False,False,False,False,False,False,False,False,False
+15-009,all-terrain vehicles,False,False,False,False,0.008445773234,0.2949177921,False,False,False,False,False,False,False,False,False,False,False
+15-708,bob-cat zero turn riding mower,False,False,False,False,0.001887482132,0.1595272422,False,False,False,False,False,False,False,False,False,False,False
+15-037,utility vehicle doors,False,False,False,False,0.003844736158,0.1209107488,False,False,False,False,False,False,False,False,False,False,False
+15-040,felt cyclocross bicycles,False,True,True,True,0.1177522087,0.4369828999,True,True,True,True,True,True,True,True,True,True,True
+15-041,salsa bearpaw bicycle forks,True,True,True,True,0.1239964853,0.4567076862,True,True,True,True,True,True,True,True,True,True,True
+15-713,off-road motorcycles,False,False,False,False,0.03107999498,0.4185525775,False,False,False,False,False,False,False,False,True,True,True
+15-067,quadski and quadski xl,False,False,False,False,0.005023241076,0.2731519938,False,False,False,False,False,False,False,False,False,False,False
+15-078,zipp 88 aluminum hubs for bicycle wheels,False,True,True,True,0.08066051614,0.3906256258,True,True,True,True,True,True,True,True,True,True,True
+15-718,off-road motorcycles,False,False,False,False,0.04764799791,0.4486250281,False,False,False,False,False,True,True,True,True,True,True
+15-104,aerobars bicycle handlebars,True,True,True,True,0.06796916852,0.339287132,True,True,True,True,True,True,True,True,True,True,True
+15-727,yamaha viking vi,False,False,False,False,0.009181621939,0.2350766808,False,False,False,False,False,False,False,False,False,False,False
+15-114,hyland bicycles and aluminum fenders,True,True,True,True,0.07687665486,0.4571966231,True,True,True,True,True,True,True,True,True,True,True
+15-118,trek bicycles equipped with front disc brakes,False,True,True,True,0.09642126464,0.3273053169,True,True,True,True,True,True,True,True,True,True,True
+15-128,felt cruiser bicycles,False,True,True,True,0.1083778657,0.5472844839,True,True,True,True,True,True,True,True,True,True,True
+15-149,all-terrain vehicles (atvs),False,False,False,False,0.01493088042,0.2641429305,False,False,False,False,False,False,False,False,False,False,False
+15-166,bicycles and bicycle frame kits,False,True,True,True,0.1010957109,0.4664354026,True,True,True,True,True,True,True,True,True,True,True
+15-169,bicycles with sr suntour bicycle forks,False,True,True,True,0.1014922964,0.4526860118,True,True,True,True,True,True,True,True,True,True,True
+15-174,"golf cars, shuttles and off-road utility vehicles",False,False,False,False,0.009675747679,0.1918158829,False,False,False,False,False,False,False,False,False,False,False
+15-737,yamaha srviper snowmobiles,False,False,False,False,0.003231527754,0.196047008,False,False,False,False,False,False,False,False,False,False,False
+15-738,yamaha golf cars and personal transportation vehicles (ptv),False,False,False,False,0.006524534296,0.2107851803,False,False,False,False,False,False,False,False,False,False,False
+15-740,öhlins rxf 48 front forks for motocross bikes,False,False,True,True,0.1100216775,0.3983175457,False,True,True,True,True,True,True,True,True,True,True
+15-184,pedal axle extenders,True,False,False,True,0.07014729087,0.3133967221,False,False,True,True,True,True,True,True,False,False,False
+15-197,"briggs & stratton simplicity riding mowers, garden tractors and mower decks",False,False,False,False,0.001329214174,0.2399769872,False,False,False,False,False,False,False,False,False,False,False
+15-743,polaris youth rzr recreational off-highway vehicle,False,False,False,False,0.005658332205,0.2484693974,False,False,False,False,False,False,False,False,False,False,False
+15-205,john deere lawn tractors,False,False,False,False,0.00131691178,0.1946888417,False,False,False,False,False,False,False,False,False,False,False
+15-211,breezer downtown bicycles,False,True,True,True,0.1577389947,0.5350701809,True,True,True,True,True,True,True,True,True,True,True
+15-214,off road utility vehicles,False,False,False,False,0.009760254052,0.1936131716,False,False,False,False,False,False,False,False,False,False,False
+15-224,"trek 9.8 superfly fs sl, x1 and xt bicycles",True,True,True,True,0.08668942947,0.3727632165,True,True,True,True,True,True,True,True,True,True,True
+15-231,cannondale mountain bicycles with opi stem/steering tube,True,True,True,True,0.09719440049,0.3908238113,True,True,True,True,True,True,True,True,True,True,True
+15-232,prestone® windshield de-icer and prestone® ice & frost shield,False,False,False,False,0.001988178593,0.03866294026,False,False,False,False,False,False,False,False,False,False,False
+15-238,mini bikes,False,False,True,True,0.1408657242,0.3617593348,False,True,True,True,True,True,True,True,True,True,True
+15-253,bicycles equipped with front disc brakes and quick release levers,False,True,True,True,0.08365685539,0.4115661383,True,True,True,True,True,True,True,True,True,True,True
+16-702,recreational off-highway vehicles (rov),False,False,False,False,0.009295166413,0.285763979,False,False,False,False,False,False,False,False,False,False,False
+16-701,youth model can-am all-terrain vehicles,False,False,False,False,0.01140285564,0.230262056,False,False,False,False,False,False,False,False,False,False,False
+16-023,wethepeople envy bmx bicycles and eclat aeon cranksets,True,True,True,True,0.1027718401,0.4748968184,True,True,True,True,True,True,True,True,True,True,True
+16-706,precedent gas golf and transport vehicles,False,False,False,False,0.007623781795,0.1813340485,False,False,False,False,False,False,False,False,False,False,False
+16-707,emax compact tractors,False,False,False,False,0.001169605582,0.1722019464,False,False,False,False,False,False,False,False,False,False,False
+16-037,kona wo bicycles,True,True,True,True,0.1230319417,0.5003365874,True,True,True,True,True,True,True,True,True,True,True
+16-043,2015 exmark quest riding mowers,False,False,False,False,0.0009954343032,0.2203611732,False,False,False,False,False,False,False,False,False,False,False
+16-709,ski-doo snowmobiles,False,False,False,False,0.003288478079,0.2018413842,False,False,False,False,False,False,False,False,False,False,False
+16-049,mountain bicycles,True,True,True,True,0.09715001377,0.3636266589,True,True,True,True,True,True,True,True,True,True,True
+16-710,utility vehicles,False,False,False,False,0.008668134861,0.1676292866,False,False,False,False,False,False,False,False,False,False,False
+16-712,polaris snowmobiles,False,False,False,False,0.004970440627,0.2206562161,False,False,False,False,False,False,False,False,False,False,False
+16-713,recreational off-highway vehicles (rov),False,False,False,False,0.008597095996,0.2315899879,False,False,False,False,False,False,False,False,False,False,False
+16-714,teryx recreational off-highway vehicles,False,False,False,False,0.01386034686,0.2754232883,False,False,False,False,False,False,False,False,False,False,False
+16-061,focus izalco max bicycles,True,True,True,True,0.1021392422,0.4310346842,True,True,True,True,True,True,True,True,True,True,True
+16-068,origin8 folding bicycles,True,True,True,True,0.1420199707,0.4209122062,True,True,True,True,True,True,True,True,True,True,True
+16-718,ktm competition/closed course off-road motorcycles,False,False,False,True,0.03059329801,0.4063711762,False,False,True,True,True,False,False,False,True,True,True
+16-719,competition off-road motocross motorcycles,False,False,False,False,0.03473480451,0.4088689685,False,False,False,False,False,False,False,False,True,True,True
+16-072,stolen series bmx bicycles,True,True,True,True,0.1170893633,0.5028532743,True,True,True,True,True,True,True,True,True,True,True
+16-722,competition off-road motocross motorcycles,False,False,False,True,0.08080340709,0.3528517485,False,False,True,True,True,True,True,True,True,True,False
+16-081,britax b-safe 35 and b-safe 35 elite infant car seats and travel systems,True,False,False,False,0.002192031264,0.06504911184,False,False,False,False,False,False,False,False,False,False,False
+16-726,snowmobiles,False,False,False,False,0.01754086788,0.214055568,False,False,False,False,False,False,False,False,False,False,False
+16-727,bicycle forks,True,True,True,True,0.145746953,0.4527586699,True,True,True,True,True,True,True,True,True,True,True
+16-730,utility vehicles,False,False,False,False,0.01134031498,0.2251755446,False,False,False,False,False,False,False,False,False,False,False
+16-119,gas station hose/swivel fitting sets,False,False,False,False,0.00489202582,0.01262026932,False,False,False,False,False,False,False,False,False,False,False
+16-121,zipp® bicycle quick releases,False,True,True,True,0.03851726576,0.2339863479,True,True,True,True,True,False,True,True,False,True,True
+16-122,zipp 88 aluminum front hubs,False,False,False,True,0.05581599754,0.3193272948,False,False,True,True,True,True,True,True,True,False,False
+16-128,specialized bicycle headlights and taillights,False,True,True,True,0.08021489835,0.3945663869,True,True,True,True,True,True,True,True,True,True,True
+16-738,yamaha recreational off-highway vehicles,False,False,False,False,0.014488863,0.2303417176,False,False,False,False,False,False,False,False,False,False,False
+16-146,polaris rzr recreational off-highway vehicles (rovs),False,False,False,False,0.009133166276,0.2213796675,False,False,False,False,False,False,False,False,False,False,False
+16-739,utility vehicles,False,False,False,False,0.008493441517,0.2372433543,False,False,False,False,False,False,False,False,False,False,False
+16-740,side-by-side off-road vehicles,False,False,False,False,0.01312860566,0.2657216489,False,False,False,False,False,False,False,False,False,False,False
+16-741,recreational off-highway vehicles,False,False,False,False,0.02728205339,0.2185634822,False,False,False,False,False,False,False,False,False,False,False
+16-744,utility vehicles,False,False,False,False,0.008283320846,0.1980773956,False,False,False,False,False,False,False,False,False,False,False
+16-166,scott bicycles with syncros seat posts,True,True,True,True,0.108797117,0.4478898048,True,True,True,True,True,True,True,True,True,True,True
+16747,hed black rims,False,False,False,True,0.09456665991,0.3278034329,False,False,True,True,True,True,True,True,True,False,False
+16-752,focus spine bicycles,True,True,True,True,0.1466571245,0.4201344848,True,True,True,True,True,True,True,True,True,True,True
+16-755,polaris ranger 570 rovs,False,False,False,False,0.005984409875,0.1850499511,False,False,False,False,False,False,False,False,False,False,False
+16-209,self-balancing scooters/hoverboards,False,False,False,False,0.008227798555,0.2783762217,False,False,False,False,False,False,False,False,False,False,False
+16-218,self-balancing scooters/hoverboards,False,False,False,False,0.0004076352727,0.248940289,False,False,False,False,False,False,False,False,False,False,False
+16-220,electric scooters,True,False,False,False,0.001294448775,0.3296623826,False,False,False,False,False,False,False,False,True,False,False
+16-221,mule pro side-by-side recreational off-highway vehicles,False,False,False,False,0.01307788321,0.2396231145,False,False,False,False,False,False,False,False,False,False,False
+16-229,cannondale commuter bicycles,True,True,True,True,0.1088301071,0.4759199321,True,True,True,True,True,True,True,True,True,True,True
+16-763,utility vehicles,False,False,False,False,0.0130212603,0.2209986597,False,False,False,False,False,False,False,False,False,False,False
+16-768,side-by-side utility vehicles,False,False,False,False,0.01566285159,0.2029508352,False,False,False,False,False,False,False,False,False,False,False
+16-255,motocross competition off-road motorcycles,False,False,False,False,0.03412344508,0.3948924541,False,False,False,False,False,False,False,False,True,True,True
+16-257,recreational off-highway vehicles (rovs),False,False,False,False,0.008503732865,0.2882331014,False,False,False,False,False,False,False,False,False,False,False
+16-264,polaris ranger 900 recreational off-highway vehicles (rovs),False,False,False,False,0.007277503825,0.2025058419,False,False,False,False,False,False,False,False,False,False,False
+16-270,breezer and fuji bicycles,True,True,True,True,0.1736735455,0.464312464,True,True,True,True,True,True,True,True,True,True,True
+17-700,glion electric scooters,True,False,False,False,0.001969152571,0.3079143465,False,False,False,False,False,False,False,False,False,False,False
+17-008,road bicycles,False,True,True,True,0.09765911726,0.5128198862,True,True,True,True,True,True,True,True,True,True,True
+17-022,mountain bike rear shock absorbers,True,False,True,True,0.1317812593,0.3036290705,False,True,True,True,True,True,True,True,False,False,True
+17-025,trek farley bicycles and framesets,True,True,True,True,0.1094449524,0.4737865329,True,True,True,True,True,True,True,True,True,True,True
+17-708,bionic runner bicycles,True,True,True,True,0.06502533198,0.4192863107,True,True,True,True,True,True,True,True,True,True,True
+17-027,closed-course/competition off-road motorcycles,False,False,False,False,0.03061852028,0.4090473056,False,False,False,False,False,False,False,False,True,True,True
+17-711,fun-karts,False,False,False,False,0.003632952008,0.1998252571,False,False,False,False,False,False,False,False,False,False,False
+17-712,atv and utv clutches,False,False,False,False,0.002768911097,0.1630575061,False,False,False,False,False,False,False,False,False,False,False
+17-714,side-by-side off-road vehicles,False,False,False,False,0.01408963492,0.2579268813,False,False,False,False,False,False,False,False,False,False,False
+17-721,kingquad 750 all-terrain vehicles (atvs),False,False,False,False,0.006637944562,0.2327562571,False,False,False,False,False,False,False,False,False,False,False
+17-061,sportsman 570 all-terrain vehicles (atvs),False,False,False,False,0.007289882389,0.2723245621,False,False,False,False,False,False,False,False,False,False,False
+17-067,bad boy off-road utility vehicles,False,False,False,False,0.007129390702,0.2126174867,False,False,False,False,False,False,False,False,False,False,False
+17-724,snowmobiles,False,False,False,False,0.005780751598,0.1825375557,False,False,False,False,False,False,False,False,False,False,False
+17-726,side-by-side off-road vehicles,False,False,False,False,0.01653003445,0.2376748323,False,False,False,False,False,False,False,False,False,False,False
+17-727,snowmobiles with aftermarket turbochargers,False,False,False,False,0.002836581475,0.05363733321,False,False,False,False,False,False,False,False,False,False,False
+17-070,trek 720 disc bicycles and wheel sets,True,True,True,True,0.1782133468,0.4708673656,True,True,True,True,True,True,True,True,True,True,True
+17-102,polaris recreational off-highway vehicles (rovs),False,False,False,False,0.007321084068,0.2324319184,False,False,False,False,False,False,False,False,False,False,False
+17-111,fuji bicycles,True,True,True,True,0.1238314564,0.4191255569,True,True,True,True,True,True,True,True,True,True,True
+17-112,sportsman 850 and 1000 all-terrain vehicles (atvs),False,False,False,False,0.009147120843,0.2621088624,False,False,False,False,False,False,False,False,False,False,False
+17-114,electric bicycles,True,True,True,True,0.1221364735,0.612663269,True,True,True,True,True,True,True,True,True,True,True
+17-116,gas station hose swivel connectors,False,False,False,False,0.0009980203604,-0.003934774548,False,False,False,False,False,False,False,False,False,False,False
+17-117,look cycle road bikes and aerostems,True,False,True,True,0.1222158093,0.3384386301,False,True,True,True,True,True,True,True,True,False,True
+17-126,pine mountain bicycles,True,True,True,True,0.1125937407,0.465095222,True,True,True,True,True,True,True,True,True,True,True
+17-739,utility vehicles,False,False,False,False,0.01306841054,0.2415124029,False,False,False,False,False,False,False,False,False,False,False
+17-740,"sportsman 450, 570, 850, 1000 and scrambler 1000 all-terrain vehicles (atvs)",False,False,False,False,0.01015616243,0.2640180886,False,False,False,False,False,False,False,False,False,False,False
+17-140,chromag bicycle stems,True,True,True,True,0.04239140756,0.2709824443,True,True,True,True,True,True,True,True,False,True,True
+17-147,cobra s handlebar stems,False,False,False,True,0.02100290919,0.1854884177,False,False,True,True,True,False,False,False,False,False,False
+17-744,recreational off-highway vehicles (rovs),False,False,False,False,0.007439911549,0.2345559299,False,False,False,False,False,False,False,False,False,False,False
+17-745,rmk and sks snowmobiles,False,False,False,False,0.00321086458,0.2156474888,False,False,False,False,False,False,False,False,False,False,False
+17-152,vanmoof b and s series bicycles,True,True,True,True,0.1368378697,0.4581645727,True,True,True,True,True,True,True,True,True,True,True
+17-748,snowmobiles,False,False,False,False,0.004306928028,0.1989234984,False,False,False,False,False,False,False,False,False,False,False
+17-750,bicycle forks,True,True,True,True,0.08595653715,0.4376356602,True,True,True,True,True,True,True,True,True,True,True
+17-751,"utility vehicles, recreational off-highway vehicles and all-terrain vehicles",False,False,False,False,0.009281132781,0.2449555993,False,False,False,False,False,False,False,False,False,False,False
+17-753,cub cadet 2016 challenger utility vehicles,False,False,False,False,0.008040582566,0.2321163416,False,False,False,False,False,False,False,False,False,False,False
+17-754,electric bicycle conversion copenhagen wheels,True,True,True,True,0.07853044557,0.456887573,True,True,True,True,True,True,True,True,True,True,True
+17-189,5-point camlock harness belts,False,False,False,False,0.0005731980453,0.08432172239,False,False,False,False,False,False,False,False,False,False,False
+17-756,polaris rzr 570 and rzr s 570 recreational off-highway vehicles (rovs),False,False,False,False,0.00971018862,0.215067178,False,False,False,False,False,False,False,False,False,False,False
+17-190,sportsman 570 all-terrain vehicles (atvs),False,False,False,False,0.009023026029,0.2381015718,False,False,False,False,False,False,False,False,False,False,False
+17-195,rzr 170 recreational off-highway vehicles (rovs),False,False,False,False,0.009471654651,0.2147718966,False,False,False,False,False,False,False,False,False,False,False
+17-203,polaris scrambler all-terrain vehicle (atvs),False,False,False,False,0.006033817578,0.2496763617,False,False,False,False,False,False,False,False,False,False,False
+17-204,all-terrain vehicles (atvs),False,False,False,False,0.01158404824,0.2620944679,False,False,False,False,False,False,False,False,False,False,False
+17-763,general recreational off-highway vehicles (rovs),False,False,False,False,0.01421063034,0.2495042235,False,False,False,False,False,False,False,False,False,False,False
+17-764,crf450r motocross off-road motorcycles,False,False,False,True,0.03880799695,0.3715687096,False,False,True,True,True,False,False,False,True,True,True
+17-218,brute force 300 all-terrain vehicles (atvs),False,False,False,False,0.006340412217,0.2484272569,False,False,False,False,False,False,False,False,False,False,False
+17-227,john deere d105 lawn tractors and service part transmissions,False,False,False,False,0.002088216394,0.2096778452,False,False,False,False,False,False,False,False,False,False,False
+17-230,gen1 and gen 2 motorcycle clip-on handlebars,False,False,False,True,0.0207593374,0.2782316506,False,False,True,True,True,False,False,False,False,False,False
+18-002,bicycle brakes,False,True,True,True,0.06835621951,0.3643170595,True,True,True,True,True,True,True,True,True,True,True
+18-011,polaris ace 325 recreational off-highway vehicles (rovs),False,False,False,False,0.01281383619,0.2345142663,False,False,False,False,False,False,False,False,False,False,False
+18-017,arctic cat recreational off-highway vehicles (rovs),False,False,False,False,0.01418790604,0.2655563951,False,False,False,False,False,False,False,False,False,False,False
+18-018,polaris general side-by-side recreational off-highway vehicles (rovs),False,False,False,False,0.01357423725,0.2302296311,False,False,False,False,False,False,False,False,False,False,False
+18-037,arctic cat rovs with winches,False,False,False,False,0.008674704367,0.2459771335,False,False,False,False,False,False,False,False,False,False,False
+18-704,rtv-x series utility vehicles,False,False,False,False,0.008190053161,0.2435701042,False,False,False,False,False,False,False,False,False,False,False
+18-051,camso dirt to snow bike conversion kits,False,False,True,True,0.1048319703,0.3208113909,False,True,True,True,True,True,True,True,True,False,True
+18-705,john deere compact utility tractors,False,False,False,False,0.00120552262,0.2197471261,False,False,False,False,False,False,False,False,False,False,False
+18-074,folding brompton bicycles,True,True,True,True,0.09906102386,0.4034962654,True,True,True,True,True,True,True,True,True,True,True
+18-708,polaris rzr xp 4 turbo rovs,False,False,False,False,0.004092212541,0.2025297135,False,False,False,False,False,False,False,False,False,False,False
+18-709,john deere crossover gator™ utility vehicles,False,False,False,False,0.008145696004,0.1314509809,False,False,False,False,False,False,False,False,False,False,False
+18-718,john deere compact utility tractors,False,False,False,False,0.003273080584,0.2024493068,False,False,False,False,False,False,False,False,False,False,False
+18-719,john deere ztrak™ riding mowers,False,False,False,False,0.001001799513,0.2318314314,False,False,False,False,False,False,False,False,False,False,False
+18-725,yamaha golf cars and personal transportation vehicles (ptvs),False,False,False,False,0.007190034417,0.1912870556,False,False,False,False,False,False,False,False,False,False,False
+18-108,ultrax and ultra1 folding bicycles,True,True,True,True,0.115240119,0.4121143818,True,True,True,True,True,True,True,True,True,True,True
+18-726,husqvarna fs 450 closed course competition motorcycles,False,False,False,True,0.03189953384,0.3695231676,False,False,True,True,True,False,False,False,True,True,True
+18-133,model year 2014-2018 polaris rzr xp 1000,False,False,False,False,0.006141053436,0.2429317832,False,False,False,False,False,False,False,False,False,False,False
+18-735,2017 can-am outlander and outlander max all-terrain vehicles (atvs),False,False,False,False,0.007022120231,0.213368237,False,False,False,False,False,False,False,False,False,False,False
+18-144,polaris phoenix 200 all-terrain vehicles (atvs),False,False,False,False,0.008578265481,0.2404511422,False,False,False,False,False,False,False,False,False,False,False
+18-737,polaris ranger xp recreational off-highway vehicles (rovs),False,False,False,False,0.008312152511,0.219861269,False,False,False,False,False,False,False,False,False,False,False
+18-151,specialized bicycles with stout cranks,True,True,True,True,0.1006158426,0.4352979958,True,True,True,True,True,True,True,True,True,True,True
+18-742,recreational off-highway vehicles (rovs),False,False,False,False,0.008454213132,0.256164372,False,False,False,False,False,False,False,False,False,False,False
+18-166,sladda bicycles,True,True,True,True,0.1369711645,0.5435589552,True,True,True,True,True,True,True,True,True,True,True
+18-745,john deere 120r compact utility tractor loaders,False,False,False,False,0.001132481186,0.1501843631,False,False,False,False,False,False,False,False,False,False,False
+18-174,a&i tractor canopies,False,False,False,False,0.0009822536638,0.1332718879,False,False,False,False,False,False,False,False,False,False,False
+18-750,2018 can-am outlander and renegade all-terrain vehicles (atvs),False,False,False,False,0.00784290086,0.2845733166,False,False,False,False,False,False,False,False,False,False,False
+18-193,bontrager line pro flat bicycle pedals,True,True,True,True,0.1061372724,0.3927913308,True,True,True,True,True,True,True,True,True,True,True
+18-197,timemachine 01 bicycles,True,True,True,True,0.1532028058,0.3789541125,True,True,True,True,True,True,True,True,True,True,True
+18-200,hill topper electric bike motor controller circuit board,False,False,True,True,0.1269237516,0.4377274513,False,True,True,True,True,True,True,True,True,True,True
+18-757,bobcat 3400 and 3400xl utility vehicles,False,False,False,False,0.006161909793,0.1946843415,False,False,False,False,False,False,False,False,False,False,False
+18-758,gravely atlas jsv 3000 and 6000 utility vehicles,False,False,False,False,0.01588711956,0.2383020222,False,False,False,False,False,False,False,False,False,False,False
+18-759,crf250r off-road motorcycles,False,False,False,False,0.04873692374,0.4299172163,False,False,False,False,False,True,True,True,True,True,True
+18-760,model year 2017-2018 polaris ace 150 and model year 2018 polaris ranger 150 recreational off-highway vehicles (rovs),False,False,False,False,0.007656978765,0.2189487517,False,False,False,False,False,False,False,False,False,False,False
+18-761,yamaha srventure dx snowmobiles,True,False,False,False,0.005142637728,0.1875658035,False,False,False,False,False,False,False,False,False,False,False
+18-207,off-road utility vehicles,False,False,False,False,0.009504528465,0.2652311921,False,False,False,False,False,False,False,False,False,False,False
+18-762,model year 2018 rzr xp turbo s recreational off-highway vehicles (rovs),False,False,False,False,0.02592575263,0.2110886872,False,False,False,False,False,False,False,False,False,False,False
+18-765,"model year 2018 polaris ranger 500, ranger 570, ranger ev, and ranger ev li-ion recreational off-highway vehicles (rovs)",False,False,False,False,0.01190910894,0.2458223104,False,False,False,False,False,False,False,False,False,False,False
+18-766,john deere xuv590 and xuv590 s4 gator™ utility vehicles,False,False,False,False,0.01533277898,0.2771687806,False,False,False,False,False,False,False,False,False,False,False
+18-226,woodcraft clip-on adapters for motorcycle handlebars,False,False,False,True,0.03115454123,0.3160455227,False,False,True,True,True,False,False,False,False,False,False
+18-233,cforce all-terrain off-highway vehicles (atvs),False,False,False,False,0.009313424677,0.2389462292,False,False,False,False,False,False,False,False,False,False,False
+18-236,adult tricycles (trikes),False,False,False,True,0.06745230293,0.3932762742,False,False,True,True,True,True,True,True,True,True,True
+19-701,"yamaha golf cars, personal transportation and specialty vehicles",False,False,False,False,0.007086562038,0.2137805223,False,False,False,False,False,False,False,False,False,False,False
+19-707,cub cadet challenger 400 utility vehicles,False,False,False,False,0.01622255758,0.1986712366,False,False,False,False,False,False,False,False,False,False,False
+19-019,2018 schwinn abbott adult men's full suspension mountain bicycles,True,True,True,True,0.1483500742,0.3875075877,True,True,True,True,True,True,True,True,True,True,True
+19-711,recreational off-highway vehicles (rovs),False,False,False,False,0.00837226441,0.2453151047,False,False,False,False,False,False,False,False,False,False,False
+19-713,"kubota zero turn mowers, compact tractors, and ride-on mowers",False,False,False,False,0.002429995641,0.2345568836,False,False,False,False,False,False,False,False,False,False,False
+19-714,recreational off-highway vehicles (rovs),False,False,False,False,0.02331080462,0.2412626147,False,False,False,False,False,False,False,False,False,False,False
+19-722,kawasaki mule™ pro off-highway utility vehicles,False,False,False,False,0.01341858241,0.2379581928,False,False,False,False,False,False,False,False,False,False,False
+19-052,terratrike rambler e.v.o adult tricycles,False,False,False,True,0.04185469511,0.3974508345,False,False,True,True,True,True,True,True,True,True,True
+19-069,sram i-motion 3 internal gear hubs (coaster brake version) for bicycles,False,True,True,True,0.09675339957,0.3524530232,True,True,True,True,True,True,True,True,True,True,True
+19-726,havoc off-highway utility vehicles (rovs),False,False,False,False,0.009273013266,0.2394248247,False,False,False,False,False,False,False,False,False,False,False
+19-727,stampede and rustler off-highway utility vehicles (rovs),False,False,False,False,0.01231955431,0.2272096425,False,False,False,False,False,False,False,False,False,False,False
+19-728,kawasaki mule™ pro-mx™ off-highway utility vehicles,False,False,False,False,0.0157381485,0.2460084707,False,False,False,False,False,False,False,False,False,False,False
+19-729,stromer st5 electric bicycles,False,True,True,True,0.09207010554,0.5250590444,True,True,True,True,True,True,True,True,True,True,True
+19-097,salsa warbird and vaya bicycles,False,True,True,True,0.1397221473,0.4537658989,True,True,True,True,True,True,True,True,True,True,True
+19-735,ktm 50 sx and husqvarna tc 50 motorcycles,False,False,False,True,0.0375506598,0.3984960318,False,False,True,True,True,False,False,False,True,True,True
+19-104,"specialized roubaix, ruby, diverge, and sirrus bicycles with steerer tube collars",True,True,True,True,0.1274789158,0.4012181759,True,True,True,True,True,True,True,True,True,True,True
+19-745,"2017 ski doo mxz, summit and renegade snowmobiles",False,False,False,False,0.01509805582,0.297534883,False,False,False,False,False,False,False,False,False,False,False
+19-746,havoc recreational off-highway vehicles (rovs),False,False,False,False,0.01033700857,0.2474475205,False,False,False,False,False,False,False,False,False,False,False
+19-749,model year 2019 polaris rzr xp 4 turbo s recreational off-highway vehicles (rovs),False,False,False,False,0.006374848046,0.1975511312,False,False,False,False,False,False,False,False,False,False,False
+19-753,recreational off-highway vehicles (rovs),False,False,False,False,0.008044374417,0.2716484666,False,False,False,False,False,False,False,False,False,False,False
+19-755,yamaha grizzly atvs and wolverine x2 side-by-side vehicles (rov),False,False,False,False,0.01861548129,0.2940961421,False,False,False,False,False,False,False,False,False,False,False
+19-156,"faraday electric porteur, porteur s, cortland and cortland s bicycle seat posts",True,True,True,True,0.1301463848,0.3587259948,True,True,True,True,True,True,True,True,True,True,True
+19-157,rockshox lyrik and rockshox yari front suspension forks,False,False,False,True,0.09764450324,0.3744976521,False,False,True,True,True,True,True,True,True,True,True
+19-175,2013 through 2016 cannondale caadx cyclocross bicycles,True,True,True,True,0.1119401557,0.4057895839,True,True,True,True,True,True,True,True,True,True,True
+19-766,"2017 ski doo mxz, summit and renegade snowmobiles and 2018 mxz and renegade snowmobiles",False,False,False,False,0.01816019113,0.2464416921,False,False,False,False,False,False,False,False,False,False,False
+19-768,ssr motorsports competition off-road motorcycle,False,False,False,False,0.03369682751,0.3862340152,False,False,False,False,False,False,False,False,True,True,True
+19-769,"club car gas carryall 300, transporter, villager vehicles, streetrod lux and streetrod vintage vehicles",False,False,False,False,0.007324047232,0.1589989364,False,False,False,False,False,False,False,False,False,False,False
+19-770,"club car precedent, tempo, onward and villager model gas golf and transport vehicles",False,False,False,False,0.006904252142,0.1614099443,False,False,False,False,False,False,False,False,False,False,False
+19-773,2019 ski-doo snowmobiles equipped with an 850 e-tec engine,False,False,False,False,0.01684228282,0.283886373,False,False,False,False,False,False,False,False,False,False,False
+19-774,"yamaha golf cars, personal transportation and specialty vehicles",False,False,False,False,0.008390881476,0.1890793741,False,False,False,False,False,False,False,False,False,False,False
+19-776,john deere xuv835 gator utility vehicles,False,False,False,False,0.0155301644,0.2438944876,False,False,False,False,False,False,False,False,False,False,False
+19-777,teryx® and teryx4™ recreational off-highway vehicles (rovs),False,False,False,False,0.007508575573,0.2602192163,False,False,False,False,False,False,False,False,False,False,False
+19-202,momo quick release steering wheel adapters for race cars,False,False,False,False,0.002986725614,0.1617303789,False,False,False,False,False,False,False,False,False,False,False
+20-702,mercane widewheel electric kick scooters,True,False,False,False,0.01247142996,0.3026279211,False,False,False,False,False,False,False,False,False,False,False
+20-703,lawn mower engines,False,False,False,False,0.005495290144,0.1792883277,False,False,False,False,False,False,False,False,False,False,False
+20-706,"john deere 4044r, 4052r and 4066r compact utility tractors",False,False,False,False,0.02048298141,0.183055222,False,False,False,False,False,False,False,False,False,False,False
+20-021,"snapper rear engine 33"" riding mowers",False,False,False,False,0.001109698461,0.2009889632,False,False,False,False,False,False,False,False,False,False,False
+20-035,trek super commuter+ 8s,True,False,False,True,0.093440374,0.5742557049,False,False,True,True,True,True,True,True,True,True,True
+20-039,aeria ultimate carbon aerobars,False,False,False,True,0.04805661124,0.3088109195,False,False,True,True,True,True,True,True,False,False,False
+20-042,teammachine slr01 disc bicycles and framesets,True,True,True,True,0.1468672429,0.444177866,True,True,True,True,True,True,True,True,True,True,True
+20-713,model year 2017-2018 brutus utility vehicles (utvs),False,False,False,False,0.008344540863,0.1976113021,False,False,False,False,False,False,False,False,False,False,False
+20-714,model year 2019 polaris pro xd utility vehicles (utvs),False,False,False,False,0.007287155398,0.2076643705,False,False,False,False,False,False,False,False,False,False,False
+20-715,model year 2017-2018 bobcat 3650 utility vehicles (utvs),False,False,False,False,0.003697705843,0.1783729941,False,False,False,False,False,False,False,False,False,False,False
+20-073,"gas-powered e-z-go, cushman and tracker brand off-road vehicles",False,False,False,False,0.01013790391,0.2156915367,False,False,False,False,False,False,False,False,False,False,False
+20-718,yamaha golf cars,False,False,False,False,0.00628385895,0.1817561388,False,False,False,False,False,False,False,False,False,False,False
+20-726,kawasaki mule pro off-highway utility vehicles,False,False,False,False,0.01321555867,0.1911379099,False,False,False,False,False,False,False,False,False,False,False
+20-727,kawasaki mule pro off-highway utility vehicles,False,False,False,False,0.01081226738,0.2460180521,False,False,False,False,False,False,False,False,False,False,False
+20-728,"woom model 4, 5, 6 bicycles",True,True,True,True,0.09656018275,0.4855277836,True,True,True,True,True,True,True,True,True,True,True
+20-108,yeti snowmx conversion kits,False,False,False,True,0.1073598051,0.3471926451,False,False,True,True,True,True,True,True,True,False,False
+20-733,model year 2018 - 2020 ranger xp 1000 & crew xp 1000 off-road vehicles,False,False,False,False,0.008574014833,0.2079656124,False,False,False,False,False,False,False,False,False,False,False
+20-734,model year 2019 - 2020 ranger xp 1000 & crew xp 1000 off-road vehicles,False,False,False,False,0.01090177166,0.240435034,False,False,False,False,False,False,False,False,False,False,False
+20-735,model year 2019 polaris pro xd and model year 2020 ranger utility vehicles (utvs),False,False,False,False,0.009451818838,0.1954562068,False,False,False,False,False,False,False,False,False,False,False
+20-122,garia golf & courtesy battery-powered electric vehicles,False,False,False,False,0.006402103468,0.2748889327,False,False,False,False,False,False,False,False,False,False,False
+20-751,recreational off-highway vehicles (rovs),False,False,False,False,0.009491467032,0.2433373034,False,False,False,False,False,False,False,False,False,False,False
+20-757,model year 2018-2020 polaris phoenix 200 atvs,False,False,False,False,0.008714497578,0.2503720522,False,False,False,False,False,False,False,False,False,False,False
+20-758,model year 2019 - 2020 ranger xp 1000 & model year 2020 general xp 1000 utility vehicles (utvs),False,False,False,False,0.008974734612,0.212423563,False,False,False,False,False,False,False,False,False,False,False
+20-150,"rocky mountain non-electric alloy frame instinct, instinct bc and pipeline bicycles",True,True,True,True,0.1162765185,0.4447044134,True,True,True,True,True,True,True,True,True,True,True
+20-764,model year 2015-2020 axys trail performance and crossover snowmobiles,False,False,False,False,0.003720642723,0.1662769318,False,False,False,False,False,False,False,False,False,False,False
+20-765,"model year 2020 ranger xp 1000 and ranger crew xp 1000 off-road vehicles, model years 2019 - 2020 pro xd 4000d utvs, model year 2019 pro xd 2000d utvs, and model year 2020 bobcat uv34 and uv34xl utvs",False,False,False,False,0.00853705607,0.2276714891,False,False,False,False,False,False,False,False,False,False,False
+20-174,immi subzero 4-point and immi click6 6-point utv harnesses,False,False,False,False,0.003091289259,0.08420462906,False,False,False,False,False,False,False,False,False,False,False
+20-776,2020 zforce 950 sport recreational off-highway vehicles (rovs),False,False,False,False,0.008458894544,0.2206942141,False,False,False,False,False,False,False,False,False,False,False
+20-177,"whill personal electric vehicles, model ci",False,False,False,False,0.004134374583,0.2511546016,False,False,False,False,False,False,False,False,False,False,False
+20-188,electric bicycles,True,True,True,True,0.1368972093,0.5736362934,True,True,True,True,True,True,True,True,True,True,True
+20-190,"sirrus, sirrus x and sirrus sport bicycles with alloy cranks",True,True,True,True,0.08186167407,0.4261026382,True,True,True,True,True,True,True,True,True,True,True
+20-781,2020 and 2021 zforce 950 sport recreational off-highway vehicles (rovs),False,False,False,False,0.009457156014,0.302899003,False,False,False,False,False,False,False,False,False,False,False
+21-025,salsa cutthroat bicycles and forks,True,True,True,True,0.1117926794,0.5051604509,True,True,True,True,True,True,True,True,True,True,True
+21-709,"model years 2020-2021 rzr pro xp, pro xp4 and model year 2021 rzr turbo s, turbo s4, xp turbo and xp 4 turbo rov",False,False,False,False,0.008576392229,0.2876830995,False,False,False,False,False,False,False,False,False,False,False
+21-036,model year 2020 aluminum santa cruz and juliana bicycles,True,True,True,True,0.1750637067,0.4324074388,True,True,True,True,True,True,True,True,True,True,True
+21-711,honda pioneer 700 & 1000 recreational off-highway vehicles (rovs) with electric power steering (eps),False,False,False,False,0.008439655354,0.2045751065,False,False,False,False,False,False,False,False,False,False,False
+21-051,cannondale canvas neo bicycles,True,True,True,True,0.1058084934,0.5489459634,True,True,True,True,True,True,True,True,True,True,True
+21-715,2021 can-am outlander and renegade all-terrain vehicles (atvs),False,False,False,False,0.01111954733,0.2911294699,False,False,False,False,False,False,False,False,False,False,False
+21-063,ozone 500® density bicycles,True,True,True,True,0.1599636922,0.5554927588,True,True,True,True,True,True,True,True,True,True,True
+21-720,model year 2021 wolverine rmax4 1000 recreational off-highway vehicles (rovs),False,False,False,False,0.01174516478,0.2322544008,False,False,False,False,False,False,False,False,False,False,False
+21-090,model year 2017-2020 masi evoluzione and gran corsa bicycles,True,True,True,True,0.1169324652,0.4865908027,True,True,True,True,True,True,True,True,True,True,True
+21-724,"model year 2020-2021 ranger 1000, ranger crew 1000, ranger xp 1000, and ranger crew xp 1000 and model year 2020 proxd 2000g, proxd 2000g h, proxd 4000g, and proxd 4000g h",False,False,False,False,0.01309941201,0.235371381,False,False,False,False,False,False,False,False,False,False,False
+21-727,ktm sx-e 5 and husqvarna ee-5 motorcycles,False,False,False,False,0.03651859796,0.4406299293,False,False,False,False,False,False,False,False,True,True,True
+21-732,"model year 2020-2021 ranger 1000 and ranger crew 1000, model year 2020 proxd 2000g and 4000g, model year 2020-2021 ariens/gravely jsv3200, jsv3400, and jsv6400, model year 2020 bobcat uv34 4x4 gas and uv34 xl gas, and model year 2021 bobcat uv34 4x4 gas",False,False,False,False,0.01112847277,0.2547540665,False,False,False,False,False,False,False,False,False,False,False
+21-733,"ktm, husqvarna and gasgas closed course competition motorcycles",False,False,False,True,0.07844267906,0.4160030484,False,False,True,True,True,True,True,True,True,True,True
+21-116,brompton electric folding bicycles,True,True,True,True,0.08361253179,0.4551690817,True,True,True,True,True,True,True,True,True,True,True
+21-738,brute force® 750 all-terrain vehicles (atvs),False,False,False,False,0.007668472728,0.2667084932,False,False,False,False,False,False,False,False,False,False,False
+21-739,teryx® off-highway vehicles (rovs),False,False,False,False,0.01340557184,0.2089189887,False,False,False,False,False,False,False,False,False,False,False
+21-741,crf450r off-road motorcycles,False,False,False,False,0.03648140318,0.433327198,False,False,False,False,False,False,False,False,True,True,True
+21-742,2021 cforce 800xc all-terrain vehicles (atvs),False,False,False,False,0.02319304057,0.2655145526,False,False,False,False,False,False,False,False,False,False,False
+21-744,model year 2021 rzr pro xp and rzr pro xp 4 (rovs),False,False,False,False,0.01011618915,0.2587251663,False,False,False,False,False,False,False,False,False,False,False
+21-746,model year 2021-2022 ski-doo snowmobiles,False,False,False,False,0.004911446918,0.2578070462,False,False,False,False,False,False,False,False,False,False,False
+21-748,john deere xuv590 and xuv590 s4 gator™ utility vehicles,False,False,False,False,0.008676082018,0.2523111105,False,False,False,False,False,False,False,False,False,False,False
+21-753,2021 can-am outlander and renegade atvs,False,False,False,False,0.009307872032,0.2428486049,False,False,False,False,False,False,False,False,False,False,False
+21-765,"model year 2021 general 1000, general 4 1000, general xp 1000 and general xp 4 1000 rovs",False,False,False,False,0.007782507359,0.2386181653,False,False,False,False,False,False,False,False,False,False,False
+21-766,model year 2021 rzr pro xp and rzr pro xp 4 recreational off-road vehicles (rovs),False,False,False,False,0.00763795683,0.2159790993,False,False,False,False,False,False,False,False,False,False,False
+21-767,model years 2020 and 2021 can-am defender hd10 side-by-side vehicles,False,False,False,False,0.01157357514,0.2054095566,False,False,False,False,False,False,False,False,False,False,False
+21-770,specialized 1st generation turbo levo and kenevo electric mountain bike battery packs,False,False,True,True,0.126506107,0.4404143691,False,True,True,True,True,True,True,True,True,True,True
+21-183,mountain bicycles,False,True,True,True,0.1641220904,0.4294162393,True,True,True,True,True,True,True,True,True,True,True
+21-776,john deere compact utility tractors,True,False,False,False,0.0008987331025,0.2069147527,False,False,False,False,False,False,False,False,False,False,False
+21-189,hovertrax 2.0 self-balancing scooters/hoverboards with glw battery packs,False,False,False,False,0.0006360587481,0.2659885287,False,False,False,False,False,False,False,False,False,False,False
+21-779,ballz qr skewers,True,False,False,True,0.04748913634,0.1563788801,False,False,True,True,True,True,True,True,False,False,False
+21-783,e-z-go ptvs and tracker off-road vehicles,False,False,False,False,0.01255851835,0.2318909913,False,False,False,False,False,False,False,False,False,False,False
+21-784,model year 2011-2021 phoenix 200 atv,False,False,False,False,0.005205606088,0.2534102201,False,False,False,False,False,False,False,False,False,False,False
+21-203,venom youth all-terrain vehicles (atvs),False,False,False,False,0.008490960767,0.2770633996,False,False,False,False,False,False,False,False,False,False,False
+21-204,luyuan youth all-terrain vehicles (atvs),False,False,False,False,0.01341663225,0.2841962576,False,False,False,False,False,False,False,False,False,False,False
+22-003,elliptigo arc bicycles,True,True,True,True,0.1551538664,0.4927589297,True,True,True,True,True,True,True,True,True,True,True
+22-006,specialized tarmac sl7 bicycles and framesets,True,True,True,True,0.09261494877,0.463668704,True,True,True,True,True,True,True,True,True,True,True
+22-702,husqvarna and gasgas off-road closed course competition motorcycles,False,False,False,False,0.03309920783,0.3469281793,False,False,False,False,False,False,False,False,True,False,False
+22-705,kubota rtv-x1100c model utility vehicles,False,False,False,False,0.006549401795,0.1960555017,False,False,False,False,False,False,False,False,False,False,False
+22-020,honda pioneer and talon rovs,False,False,False,False,0.007031541514,0.2885738611,False,False,False,False,False,False,False,False,False,False,False
+22-030,schwinn tone electric scooters (e-scooters),True,False,False,False,0,0.3317215443,False,False,False,False,False,False,False,False,True,False,False
+22-032,hisun 250cc utility vehicles,False,False,False,False,0.008990982237,0.2360208631,False,False,False,False,False,False,False,False,False,False,False
+22-714,polaris rzr and general recreational off-road vehicles,False,False,False,False,0.00873350537,0.2337088585,False,False,False,False,False,False,False,False,False,False,False
+22-043,crt motor youth all-terrain vehicles (atvs),False,False,False,False,0.007334616762,0.272636652,False,False,False,False,False,False,False,False,False,False,False
+22-716,outlaw 110 efi youth all-terrain vehicles (atvs),False,False,False,False,0.008757350855,0.2607164383,False,False,False,False,False,False,False,False,False,False,False
+22-051,2021 model year giant and liv adult bicycles,True,True,True,True,0.09270349879,0.5078047514,True,True,True,True,True,True,True,True,True,True,True
+22-717,e-z-go freedom rxv with rear facing seat personal transportation vehicles (ptv),True,False,False,False,0.004367520224,0.1915739477,False,False,False,False,False,False,False,False,False,False,False
+22-068,maxtrade's youth coolster mountopz all-terrain vehicles (atvs),False,False,False,False,0.007470771284,0.2818768024,False,False,False,False,False,False,False,False,False,False,False
+22-720,ski-doo snowmobiles,False,False,False,False,0.005073632581,0.191876024,False,False,False,False,False,False,False,False,False,False,False
+22-721,2022 can-am outlander atvs,False,False,False,False,0.00407361505,0.3179345727,False,False,False,False,False,False,False,False,True,False,False
+22-081,"american landmaster ev, l3, l4, l5, l5w and l7 utility vehicles (utvs)",False,False,False,False,0.007889990797,0.2230564058,False,False,False,False,False,False,False,False,False,False,False
+22-726,yamaha golf cars and personal transportation vehicles (ptv),False,False,False,False,0.007702839632,0.2161983848,False,False,False,False,False,False,False,False,False,False,False
+22-729,"model year 2022 matryx rmk, indy, switchback, voyageur, and nordic pro snowmobiles",False,False,False,False,0.004815059678,0.1887446642,False,False,False,False,False,False,False,False,False,False,False
+22-732,ski-doo snowmobiles,False,False,False,False,0.003258685312,0.204020232,False,False,False,False,False,False,False,False,False,False,False
+22-096,honda talon 1000 rovs,False,False,False,False,0.008651848085,0.2497956753,False,False,False,False,False,False,False,False,False,False,False
+22-104,shop pro rv & marine antifreeze,False,False,False,False,0.001445897725,0.04260598496,False,False,False,False,False,False,False,False,False,False,False
+22-744,model year 2022 rzr pro r 4 premium and rzr pro r 4 ultimate recreational off-road vehicles,False,False,False,False,0.008412279179,0.2584827244,False,False,False,False,False,False,False,False,False,False,False
+22-746,off-road motorcycles,False,False,False,False,0.06607701092,0.4546915591,False,False,False,False,False,True,True,True,True,True,True
+22-131,greenspeed magnum and magnum xl recumbent trikes with quick release front axles and replacement quick release axles,False,False,False,True,0.05883198212,0.3196638227,False,False,True,True,True,True,True,True,True,False,False
+22-132,santa cruz bicycles 2022 heckler 9 electric bicycles,True,True,True,True,0.1132889272,0.5769714117,True,True,True,True,True,True,True,True,True,True,True
+22-747,off-road side-by-side vehicles,False,False,False,False,0.02347501308,0.2334239334,False,False,False,False,False,False,False,False,False,False,False
+22-135,hover-1 superfly hoverboards,True,False,False,False,0,0.1278995574,False,False,False,False,False,False,False,False,False,False,False
+22-152,intimidator and mahindra branded utility vehicles (utvs),False,False,False,False,0.007912731658,0.2110019028,False,False,False,False,False,False,False,False,False,False,False
+22-155,brompton electric folding bicycles,False,True,True,True,0.1358268222,0.4614857733,True,True,True,True,True,True,True,True,True,True,True
+22-753,model year 2021 and 2022 kodiak 700 all-terrain vehicles (atvs),False,False,False,False,0.009982204845,0.2810280919,False,False,False,False,False,False,False,False,False,False,False
+22-756,john deere x380 and x390 lawn tractors,False,False,False,False,0.002126573102,0.2057641745,False,False,False,False,False,False,False,False,False,False,False
+22-757,fugleman® ut10e and ut10x utility terrain vehicles (utvs),False,False,False,False,0.007790922464,0.1998598576,False,False,False,False,False,False,False,False,False,False,False
+22-762,closed course competition motorcycles,False,False,False,True,0.08913839272,0.395133853,False,False,True,True,True,True,True,True,True,True,True
+22-763,arctic cat alterra 600 and tracker 600 all-terrain vehicles (atvs),False,False,False,False,0.008213742559,0.2494009137,False,False,False,False,False,False,False,False,False,False,False
+22-206,steel rolling chassis for utility vehicles,False,False,False,False,0.01029626303,0.1699580848,False,False,False,False,False,False,False,False,False,False,False
+22-209,trek model year 2022 speed concept slr and my 2021-2022 emonda slr bicycles and my 2020-2021-2022 aftermarket bontrager aeolus rsl vr-c handlebar/stems,False,True,True,True,0.0528157707,0.3792077899,True,True,True,True,True,True,True,True,True,True,True
+22-767,"polaris snowmobiles, model year 2022 patriot boost rmk khaos and patriot boost pro rmk",False,False,False,False,0.004313931041,0.1637022793,False,False,False,False,False,False,False,False,False,False,False
+22-222,model year 2022 cervélo r5 and caledonia-5 bicycles and cervélo st31 lt replacement stems,True,True,True,True,0.182502861,0.4042447209,True,True,True,True,True,True,True,True,True,True,True
+22-779,e-z-go rxv personal transportation vehicles (ptv),False,False,False,False,0.02394455036,0.2422531396,False,False,False,False,False,False,False,False,False,False,False
+22-780,barjam brackets,False,False,False,True,0.1096578145,0.3243863881,False,False,True,True,True,True,True,True,True,False,False
+22-781,yamaha viking off-road side-by-side vehicles,False,False,False,False,0.009894744171,0.1918563992,False,False,False,False,False,False,False,False,False,False,False
+23-007,ancheer e-bikes,False,False,True,True,0.3360095581,0.7913836241,False,True,True,True,True,True,True,True,True,True,True
+23-702,ski-doo snowmobiles,False,False,False,False,0.003343287426,0.2291866243,False,False,False,False,False,False,False,False,False,False,False
+23-709,radwagon 4 electric cargo bikes,False,False,True,True,0.1225864711,0.5010950565,False,True,True,True,True,True,True,True,True,True,True
+23-710,"model year 2021-2023 matryx, 2015-2022 axys, and 2013-2014 pro-ride snowmobiles",False,False,False,False,0.005409492183,0.1804076135,False,False,False,False,False,False,False,False,False,False,False
+23-055,gotway and begode unicycles,False,False,False,False,0.04478671821,0.3159284592,False,False,False,False,False,True,True,True,False,False,False
+23-712,model years 2021-2022 rzr pro xp 4 recreational off-road vehicles,False,False,False,False,0.007162652337,0.2605070472,False,False,False,False,False,False,False,False,False,False,False
+23-713,kubota rtv-xg850 model utility vehicles,False,False,False,False,0.006374265107,0.1838763952,False,False,False,False,False,False,False,False,False,False,False
+23-069,rosso motors equad x and equad q youth all-terrain vehicles (atvs),False,False,False,False,0.008687722774,0.2835138738,False,False,False,False,False,False,False,False,False,False,False
+23-716,gyroor c3 e-bikes,False,False,True,True,0.2601413256,0.5751121044,False,True,True,True,True,True,True,True,True,True,True
+23-075,gasgas off-road motorcycles,False,False,False,False,0.04671907537,0.4455747306,False,False,False,False,False,True,True,True,True,True,True
+23-719,yamaha viking off-road side-by-side vehicles,False,False,False,False,0.01150006828,0.2465747893,False,False,False,False,False,False,False,False,False,False,False
+23-086,bicycle handlebars and bicycles,False,True,True,True,0.1128676436,0.4904231727,True,True,True,True,True,True,True,True,True,True,True
+23-720,model year 2020-2023 sportsman 1000 s and scrambler 1000 s all-terrain vehicles (atvs),False,False,False,False,0.006641898385,0.2597353458,False,False,False,False,False,False,False,False,False,False,False
+23-090,2019-2021 honda talon 1000 rovs,False,False,False,False,0.01355324991,0.2271524072,False,False,False,False,False,False,False,False,False,False,False
+23-723,model year 2023 can-am side-by-side vehicles,False,False,False,False,0.01074365419,0.2362710983,False,False,False,False,False,False,False,False,False,False,False
+23-726,e-z-go personal transportation vehicles (ptvs),False,False,False,False,0.007379436873,0.2473378927,False,False,False,False,False,False,False,False,False,False,False
+23-727,electric bicycles,False,True,True,True,0.1048083621,0.565630734,True,True,True,True,True,True,True,True,True,True,True
+23-728,polaris timbersled snow bike conversion kits,False,False,True,True,0.08784516128,0.3333636522,False,True,True,True,True,True,True,True,True,False,True
+23-734,model years 2021-2023 sportsman 450 and 570 all-terrain vehicles (atvs),False,False,False,False,0.009807006457,0.2637041807,False,False,False,False,False,False,False,False,False,False,False
+23-739,arctic cat alterra 600 and tracker 600 all-terrain vehicles (atvs),False,False,False,False,0.01063409645,0.2546845973,False,False,False,False,False,False,False,False,False,False,False
+23-168,"open cycle up ekar, upper ekar, wide ekar and mind ekar bicycles",False,True,True,True,0.1444574663,0.3739085197,True,True,True,True,True,True,True,True,True,True,True
+23-169,cannondale tesoro neo x speed electric bicycles,True,True,True,True,0.1558611163,0.6132569909,True,True,True,True,True,True,True,True,True,True,True
+23-740,model years 2022-2023 rzr pro r and pro r 4 recreational off-road vehicles,False,False,False,False,0.009096251926,0.2411084175,False,False,False,False,False,False,False,False,False,False,False
+23-191,egl motor ace-branded youth all-terrain vehicles (atvs),False,False,False,False,0.006192432473,0.2741682827,False,False,False,False,False,False,False,False,False,False,False
+23-195,ricky powersports youth all-terrain vehicles (atvs),False,False,False,False,0.006012123171,0.2680394053,False,False,False,False,False,False,False,False,False,False,False
+23-751,model year 2022-2023 matryx rmk khaos and pro snowmobiles,False,False,False,False,0.005599657987,0.2316357195,False,False,False,False,False,False,False,False,False,False,False
+23-756,"advent 4f, advent 4fl, advent 6 and advent 6l golf carts",True,False,False,False,0.006441375188,0.2601824403,False,False,False,False,False,False,False,False,False,False,False
+23-757,shimano pro vibe alloy stems for road bicycles,False,True,True,True,0.1209554352,0.3798532486,True,True,True,True,True,True,True,True,True,True,True
+23-761,the preschool electric bicycles,False,True,True,True,0.04308047138,0.4021476507,True,True,True,True,True,True,True,True,True,True,True
+23-765,arctic cat 8000 series snowmobiles,False,False,False,False,0.003000526291,0.1689363718,False,False,False,False,False,False,False,False,False,False,False
+23-768,"john deere™ xuv590e, xuv590m and xuv590m s4 gator™ utility vehicles",False,False,False,False,0.01829672826,0.2586390674,False,False,False,False,False,False,False,False,False,False,False
+23-223,promax hydraulic disc brakes sold on trek bicycles,False,True,True,True,0.08726804,0.2620967627,True,True,True,True,True,True,True,True,False,True,True
+23-772,"model year 2023 yamaha golf car, personal transportation vehicles (ptv) and umax",False,False,False,False,0.007882595428,0.1700346768,False,False,False,False,False,False,False,False,False,False,False
+23-773,yamaha personal transportation vehicles,False,False,False,False,0.007288226441,0.2843065262,False,False,False,False,False,False,False,False,False,False,False
+23-258,"polaris off-road vehicles, bobcat and gravely utility vehicles, fuel pump kits and fuel tank assemblies",False,False,False,False,0.006170648853,0.2008409947,False,False,False,False,False,False,False,False,False,False,False
+23-780,model year 2021 rzr xp turbo and rzr turbo s recreational off-road vehicles,False,False,False,False,0.008647977643,0.2944926023,False,False,False,False,False,False,False,False,False,False,False
+23-270,apollo phantom electric scooters,True,False,False,False,0.001743952442,0.3620215356,False,False,False,False,False,False,False,False,True,True,False
+23-786,ski-doo and lynx snowmobiles,False,False,False,False,0.02596849133,0.1883880794,False,False,False,False,False,False,False,False,False,False,False
+23-788,"polaris snowmobiles, model year 2022-2023 matryx pro rmk and matryx rmk khaos",False,False,False,False,0.02100056157,0.1773870438,False,False,False,False,False,False,False,False,False,False,False
+23-789,disc brake calipers sold on lectric e-bicycles,False,True,True,True,0.2230808414,0.5650256276,True,True,True,True,True,True,True,True,True,True,True
+23-790,argo xplorer atvs,False,False,False,False,0.005634653388,0.3156266809,False,False,False,False,False,False,False,False,False,False,False
+23-294,11-speed bonded hollowtech ii road cranksets,False,False,False,True,0.03857652714,0.2757496834,False,False,True,True,True,False,False,False,False,False,False
+23-295,trek allant+ 7 bicycles with tektro brakes,False,True,True,True,0.1423343441,0.5374846458,True,True,True,True,True,True,True,True,True,True,True
+23-796,"model year 2023 polaris ranger xp 1000 / xp 1000 crew and ranger 1000 / 1000 crew, model year 2024 polaris pro xd full-size diesel crew, model year 2024 gravely atlas jsv-3400, and model year 2024 bobcat uv34xl gas",False,False,False,False,0.007765735594,0.2110844553,False,False,False,False,False,False,False,False,False,False,False
+23-299,onewheel electric skateboards (all models),False,False,False,False,0.001314586521,0.2291974574,False,False,False,False,False,False,False,False,False,False,False
+24-704,model year 2023 rzr pro xp and pro xp 4 and model year 2024 rzr xp and xp 4 rovs,False,False,False,False,0.008478178689,0.2419744581,False,False,False,False,False,False,False,False,False,False,False
+24-708,electric bicycles,True,True,True,True,0.1460615824,0.5970385075,True,True,True,True,True,True,True,True,True,True,True
+24-709,model year 2022 and 2023 arctic cat prowler pro / pro crew and tracker off road 800sx / 800sx crew side by side recreational off highway vehicles (rovs),False,False,False,False,0.02235880745,0.2453207672,False,False,False,False,False,False,False,False,False,False,False
+24-711,model year 2023 ranger xp 1000 northstar and xp 1000 northstar crew off-road vehicles,False,False,False,False,0.009622507099,0.2334751636,False,False,False,False,False,False,False,False,False,False,False
+24-713,electric powered e-z-go elite express l6 and elite express s6 ptv and tracker ox ev vehicles,False,False,False,False,0.007641030441,0.2607098818,False,False,False,False,False,False,False,False,False,False,False
+24-720,model year 2023 patriot 9r matryx pro rmk and patriot 9r matryx rmk khaos snowmobiles,False,False,False,False,0.02367005224,0.197955519,False,False,False,False,False,False,False,False,False,False,False
+24-722,"polaris snowmobiles, model year 2022 patriot 850 matryx rmk, indy and switchback",False,False,False,False,0.00267002488,0.1901420057,False,False,False,False,False,False,False,False,False,False,False
+24-727,2022 fugleman ut10e and ut10x utility-terrain vehicles,False,False,False,False,0.007444969223,0.1816066802,False,False,False,False,False,False,False,False,False,False,False
+24-055,model year 2023-2024 ranger xp kinetic recreational off-road vehicles (rovs),False,False,False,False,0.009918884508,0.253467977,False,False,False,False,False,False,False,False,False,False,False
+24-056,model year 2021-2024 rzr 200 youth rovs,False,False,False,False,0.008680730909,0.2599641979,False,False,False,False,False,False,False,False,False,False,False
+24-735,"can-am® commander series, defender series, maverick trail series equipped with an hd7 or 700 engines side-by-side vehicles (model year 2022 and 2023)",False,False,False,False,0.01359415417,0.2300670445,False,False,False,False,False,False,False,False,False,False,False
+24-736,utility vehicles,False,False,False,False,0.007602526129,0.2280264497,False,False,False,False,False,False,False,False,False,False,False
+24-065,hover-1 helix hoverboards (camouflage and galaxy colors only),False,False,False,False,0.0009167783271,0.1440576315,False,False,False,False,False,False,False,False,False,False,False
+24-075,class 2 sinch.2 folding e-bicycles,False,True,True,True,0.1629829057,0.47208336,True,True,True,True,True,True,True,True,True,True,True
+24-092,ascend cabrillo and minaret electric bikes,False,False,True,True,0.1714440888,0.5429029465,False,True,True,True,True,True,True,True,True,True,True
+24-103,shift brake levers,False,False,False,True,0.09196690378,0.2758355141,False,False,True,True,True,True,True,True,False,False,False
+24-740,model year 2022-2024 matryx snowmobiles equipped with patriot 650 and 850 engines,False,False,False,False,0.003529939646,0.193857953,False,False,False,False,False,False,False,False,False,False,False
+24-140,ski-doo® mxz and renegade snowmobiles equipped with pilot x skis,False,False,False,False,0.002649000575,0.1935763657,False,False,False,False,False,False,False,False,False,False,False
+24-148,gt labomba bicycles,True,True,True,True,0.1219693016,0.516720891,True,True,True,True,True,True,True,True,True,True,True
+24-154,model year 2024 arctic cat catalyst 600 series snowmobiles,False,False,False,False,0.002849467483,0.2244865,False,False,False,False,False,False,False,False,False,False,False
+24-160,tracker off road ox ev vehicles,False,False,False,False,0.009632667622,0.3258826137,False,False,False,False,False,False,False,False,True,False,False
+24-741,model year 2022-2023 snowmobiles equipped with patriot boost engines,False,False,False,False,0.004544317806,0.1814604849,False,False,False,False,False,False,False,False,False,False,False
+24-194,delta cycle and dimension stem raisers,True,False,False,True,0.05917103452,0.3122629523,False,False,True,True,True,True,True,True,False,False,False
+24-196,intimidator and mahindra branded utility vehicles (utvs),False,False,False,False,0.01034490061,0.2191323787,False,False,False,False,False,False,False,False,False,False,False
+24-218,model year 2024 prostar s4 titan adventure 155 es snowmobiles,False,False,False,False,0.01966372966,0.1784970909,False,False,False,False,False,False,False,False,False,False,False
+24-223,arctic cat 8000 and 9000 series snowmobiles,False,False,False,False,0.005743969671,0.2366289496,False,False,False,False,False,False,False,False,False,False,False
+24-228,arctic cat model year 2024 catalyst 600 snowmobiles,False,False,False,False,0.00315889966,0.2120752186,False,False,False,False,False,False,False,False,False,False,False
+24-229,prowler pro and tracker 800sx utility vehicles (utvs),False,False,False,False,0.01055382676,0.2091830671,False,False,False,False,False,False,False,False,False,False,False
+24-266,beaumont plus st bikes with disc brakes,False,False,True,True,0.1650924703,0.3334257603,False,True,True,True,True,True,True,True,True,False,True
+24-275,cargo bicycles,True,True,True,True,0.09976829169,0.4927209616,True,True,True,True,True,True,True,True,True,True,True
+24-288,model year 2023-2024 off-road motorcycles,False,False,False,False,0.0320211892,0.3858304024,False,False,False,False,False,False,False,False,True,True,True
+24-307,cfmoto zforce 950 ho sport side-by-side rovs (2022-2023),False,False,False,False,0.01120941371,0.2487753779,False,False,False,False,False,False,False,False,False,False,False
+24-312,2024 kawasaki mule pro 1000 off-highway utility vehicles,False,False,False,False,0.006318156467,0.211824283,False,False,False,False,False,False,False,False,False,False,False
+24-313,razor icon electric scooters,True,False,False,False,0.0008564014061,0.3648952246,False,False,False,False,False,False,False,False,True,True,False
+24-317,2024 arctic cat mountain 600 snowmobiles,False,False,False,False,0.01723732335,0.1585618258,False,False,False,False,False,False,False,False,False,False,False
+24-321,hover-1 dynamo e-scooters,False,False,False,False,0.0009976670676,0.3027927279,False,False,False,False,False,False,False,False,False,False,False
+24-326,peace sports youth all-terrain vehicles (atvs),False,False,False,False,0.008004732757,0.2722692192,False,False,False,False,False,False,False,False,False,False,False
+24-332,brompton t-line foldable bicycles,True,True,True,True,0.07644979446,0.4210887849,True,True,True,True,True,True,True,True,True,True,True
+24-369,"model year 2023-2024 polaris sportsman 850, xp 1000, and xp 1000 s atvs and fuel pump kits and fuel tank assemblies",False,False,False,False,0.004617998678,0.2448046505,False,False,False,False,False,False,False,False,False,False,False
+24-374,model year 2024 ranger xd 1500 and crew xd 1500 recreational off-road vehicles (rovs),False,False,False,False,0.01035305125,0.2641044259,False,False,False,False,False,False,False,False,False,False,False
+24-377,"john deere 1023e, 1025r, and 2025r compact utility tractors",False,False,False,False,0.02272965989,0.2174391747,False,False,False,False,False,False,False,False,False,False,False
+25-006,droyd fury youth all-terrain vehicles (atvs),False,False,False,False,0.007169896181,0.2684315443,False,False,False,False,False,False,False,False,False,False,False
+25-701,model years 2022-2024 arctic cat prowler pro / pro crew and tracker off road 800sx / 800sx crew side by side recreational off highway vehicles (rovs),False,False,False,False,0.01347388859,0.2061652988,False,False,False,False,False,False,False,False,False,False,False
+25-019,2024 cforce 800 touring and 2024 cforce 1000 touring all-terrain vehicles (atvs),False,False,False,False,0.01217836288,0.2468399405,False,False,False,False,False,False,False,False,False,False,False
+25-021,ricky powersports tumble weed youth and tgb blade adult all-terrain vehicles (atvs),False,False,False,False,0.01026418583,0.2474679202,False,False,False,False,False,False,False,False,False,False,False
+25-024,model year 2023-2024 ranger xp kinetic recreational off-road vehicles (rovs),False,False,False,False,0.008662939136,0.1974284351,False,False,False,False,False,False,False,False,False,False,False
+25-043,"woom bicycles off 5, off air 5, off 6, off air 6, and original 6",True,True,True,True,0.121100135,0.3909629583,True,True,True,True,True,True,True,True,True,True,True
+25-052,segway ninebot p100 kickscooters,True,False,False,False,0,0.1819746047,False,False,False,False,False,False,False,False,False,False,False
+25-702,model year 2024 ranger recreational off-road vehicles (rovs) and proxd and bobcat utility task vehicles (utvs),False,False,False,False,0.01184920961,0.2263812572,False,False,False,False,False,False,False,False,False,False,False
+25-703,model year 2024-2025 rzr xp 1000 and xp 4 1000 rovs,False,False,False,False,0.005361133339,0.2215954959,False,False,False,False,False,False,False,False,False,False,False

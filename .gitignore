@@ -1,2 +1,8 @@
 /preprocessing_output/
 __pycache__/
+.DS_Store
+*.py[cod]
+.venv/
+.ruff_cache/
+~$*
+.ipynb_checkpoints/

@@ -1,0 +1,5 @@
+-r ../requirements.txt
+ipython
+torch
+transformers>=4.40,<6
+safetensors

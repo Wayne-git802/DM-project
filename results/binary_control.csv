@@ -1,0 +1,5 @@
+method,cluster,silhouette,sample,n,falls,precision,outside_keyword
+binary,8,0.02604578359,whole cluster,265,164,0.6188679245,50
+binary,8,0.02604578359,transport cluster,178,118,0.6629213483,4
+binary,8,0.02604578359,keyword union,197,130,0.6598984772,4
+binary,8,0.02604578359,keyword then centroid,248,136,0.5483870968,10

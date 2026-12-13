@@ -1,0 +1,40 @@
+﻿section,measure,rerun_value,source_file
+5.1,Passing rules,17,02_screened_rules.csv
+5.1,Category representatives,11,02_screened_rules.csv
+5.2,Random removals retaining both rules,9966,rule_retention.csv
+5.3,Apriori hits at 1,3072,baseline_budget.csv
+5.3,Category hits at 1,3158,baseline_budget.csv
+5.3,Category hits at 2,4526,baseline_budget.csv
+5.3,Category hits at 3,5229,baseline_budget.csv
+5.4,Global rerun hits,2687,baseline_models.csv
+5.4,Category rerun hits,4526,baseline_models.csv
+5.4,Gini rerun hits,4672,baseline_models.csv
+5.4,kNN rerun hits,5306,baseline_models.csv
+6.1,Tests,750,sensitivity.csv
+6.1,Holm below 0.05,51,sensitivity.csv
+6.1,Eligibility changes,4,sensitivity.csv
+6.1,Changes passing Holm,3,sensitivity.csv
+6.3,Logistic regression rerun hits,5415,03_grouped_predictions.csv
+6.3,XGBoost rerun hits,5079,03_grouped_predictions.csv
+6.3,Soft vote 75/25 rerun hits,5419,03_grouped_predictions.csv
+6.7,Top-1 hits,4174,adaptive.csv
+6.7,Top-1 label checks,6637,adaptive.csv
+6.7,Top-2 hits,5415,adaptive.csv
+6.7,Top-2 label checks,13274,adaptive.csv
+6.7,Top-3 hits,5895,adaptive.csv
+6.7,Top-3 label checks,19911,adaptive.csv
+6.7,Adaptive hits,5347,adaptive.csv
+6.7,Adaptive label checks,11719,adaptive.csv
+6.9,natural_Basic falls / read,126 of 185,retrieval.csv
+6.9,natural_Expanded falls / read,131 of 207,retrieval.csv
+6.9,natural_Cluster falls / read,139 of 246,retrieval.csv
+6.9,natural_Basic + cluster falls / read,139 of 248,retrieval.csv
+6.9,natural_Expanded + cluster falls / read,139 of 249,retrieval.csv
+6.9,budget248_TF-IDF falls / read,138 of 248,retrieval.csv
+6.9,budget248_Basic + TF-IDF falls / read,138 of 248,retrieval.csv
+6.9,budget248_Expanded + TF-IDF falls / read,138 of 248,retrieval.csv
+6.9,budget248_SBERT falls / read,129 of 248,retrieval.csv
+6.9,budget248_Basic + SBERT falls / read,134 of 248,retrieval.csv
+6.9,budget248_Expanded + SBERT falls / read,134 of 248,retrieval.csv
+6.9,"binary center, falls at 248",136,binary_control.csv
+6.9,"semantic center, falls at 248",135,semantic_control.csv
